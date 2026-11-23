@@ -31,68 +31,46 @@ This profile is my **digital workbench and app kitchen**: a place to document id
 
 ### 🚀 Featured builds
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🐙 [OCTO AI](https://github.com/dapperdude404/octo)
-**Writing intelligence · Document Studio · Academic research foundation**
+#### 🐙 [OCTO AI — Writing & Document Studio](https://github.com/dapperdude404/octo)
 
 A full-stack writing and document workspace with local clarity/grammar tools, PDF/DOCX utilities, optional authorized provider integrations and an Android debug build.
 
 **Stack:** JavaScript · Node.js · Express · Prisma · PostgreSQL · Capacitor
 
-[**Live web app**](https://dapperdude404.github.io/octo/app/) · [**Source**](https://github.com/dapperdude404/octo) · [**Releases**](https://github.com/dapperdude404/octo/releases)
+[Live web app](https://dapperdude404.github.io/octo/app/) · [Source](https://github.com/dapperdude404/octo) · [Releases](https://github.com/dapperdude404/octo/releases)
 
-<sub>Writing-pattern scores are heuristic, not verified AI-authorship probabilities. Academic V5 remains an evolving project.</sub>
+> Local writing-pattern scores are heuristic, not verified AI-authorship probabilities. Academic V5 remains an evolving project.
 
-</td>
-<td width="50%" valign="top">
-
-#### 🌿 [SmartPlant AI](https://github.com/dapperdude404/tinyguard-ai)
-**Plant leaf health research · Deep learning**
+#### 🌿 [SmartPlant AI — Plant Leaf Research](https://github.com/dapperdude404/tinyguard-ai)
 
 Research-oriented leaf classification with a lightweight CNN, image-analysis features and a Streamlit interface.
 
 **Stack:** Python · PyTorch · MobileNetV3-Small · Streamlit
 
-[**Try the demo**](https://tinyguard-ai-rhqchfw8wkoqetj3zcwcsd.streamlit.app/) · [**Research & source**](https://github.com/dapperdude404/tinyguard-ai)
+[Try the demo](https://tinyguard-ai-rhqchfw8wkoqetj3zcwcsd.streamlit.app/) · [Research & source](https://github.com/dapperdude404/tinyguard-ai)
 
-<sub>Research prototype — not a certified agricultural diagnostic system.</sub>
+> Research prototype — not a certified agricultural diagnostic system.
 
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-#### 🧠 [AI Balance Buddy](https://github.com/dapperdude404/ai-balance-buddy)
-**Explainable machine learning · Educational AI**
+#### 🧠 [AI Balance Buddy — Educational AI Research](https://github.com/dapperdude404/ai-balance-buddy)
 
 A study-oriented prototype exploring AI reliance and self-regulated learning with transparent model comparisons and explanations.
 
 **Stack:** Python · Streamlit · scikit-learn · XGBoost · SHAP
 
-[**Try the demo**](https://ai-balance-buddy-efjzcwv3ohhckmzbuaapcp.streamlit.app/) · [**Source**](https://github.com/dapperdude404/ai-balance-buddy)
+[Try the demo](https://ai-balance-buddy-efjzcwv3ohhckmzbuaapcp.streamlit.app/) · [Source](https://github.com/dapperdude404/ai-balance-buddy)
 
-<sub>Current documented research demonstration uses synthetic profiles; not a validated individual assessment.</sub>
+> The current documented research demonstration uses synthetic profiles; it is not a validated individual assessment.
 
-</td>
-<td valign="top">
-
-#### 💻 [AI Laptop Manager](https://github.com/dapperdude404/ai-laptop-manager)
-**Windows diagnostics · Safe PC care**
+#### 💻 [AI Laptop Manager — Windows PC Care](https://github.com/dapperdude404/ai-laptop-manager)
 
 A local Windows utility for system visibility, storage inspection and deliberately guarded cleanup workflows.
 
 **Stack:** Python · Windows
 
-[**Browse source**](https://github.com/dapperdude404/ai-laptop-manager)
+[Browse source](https://github.com/dapperdude404/ai-laptop-manager)
 
-<sub>Rules-based prototype, not an autonomous agent or antivirus. Device testing is required.</sub>
+> Rules-based prototype, not an autonomous agent or antivirus. Device testing is required.
 
-</td>
-</tr>
-</table>
 
 #### 🍲 [Swaadfolio — The Recipe App](https://github.com/dapperdude404/swaadfolio)
 
