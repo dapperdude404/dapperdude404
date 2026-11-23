@@ -1,143 +1,169 @@
 <div align="center">
-  <img src="./assets/aryan-ai-banner.svg" alt="Aryan Sengar — AI Research and Engineering" width="100%" />
 
-  <h2>Hi, I'm Aryan 👋</h2>
-  <p><strong>M.Tech Artificial Intelligence student · AI project builder · Research-minded developer</strong></p>
-  <p>Exploring how machine learning, explainable AI, edge computing, and useful software can solve practical problems.</p>
+<img src="./assets/aryan-ai-banner.svg" alt="Aryan Sengar — AI Research and Engineering" width="100%" />
 
-  <a href="https://ai-journey-engineering-portfolio.leafyhutch64.chatgpt.site"><img alt="Portfolio" src="https://img.shields.io/badge/Explore-Portfolio-21c7c7?style=for-the-badge"/></a>
-  <a href="https://dapperdude404.github.io/octo/app/"><img alt="Try AI Octopus" src="https://img.shields.io/badge/Launch-AI_Octopus-7767e7?style=for-the-badge"/></a>
-  <a href="https://github.com/dapperdude404/octo/releases"><img alt="Latest releases" src="https://img.shields.io/badge/View-Releases-223c5b?style=for-the-badge"/></a>
+# Hi, I'm Aryan 👋
 
-  <p>
-    <img alt="Python" src="https://img.shields.io/badge/Python-1c3650?style=flat-square&amp;logo=python&amp;logoColor=white"/>
-    <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1c3650?style=flat-square&amp;logo=javascript&amp;logoColor=white"/>
-    <img alt="Node.js" src="https://img.shields.io/badge/Node.js-1c3650?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white"/>
-    <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-1c3650?style=flat-square&amp;logo=postgresql&amp;logoColor=white"/>
-    <img alt="Machine Learning" src="https://img.shields.io/badge/Machine_Learning-1c3650?style=flat-square"/>
-    <img alt="Android" src="https://img.shields.io/badge/Android-1c3650?style=flat-square&amp;logo=android&amp;logoColor=white"/>
-  </p>
+**M.Tech Artificial Intelligence · Research-minded developer · Practical software builder**
+
+*I turn research ideas into testable applications — from machine learning experiments to web, Android and Windows tools.*
+
+[![Portfolio](https://img.shields.io/badge/Explore-Portfolio-0C9CA3?style=for-the-badge)](https://ai-journey-engineering-portfolio.leafyhutch64.chatgpt.site)
+[![Project Workbench](https://img.shields.io/badge/Enter-Project_Workbench-6766D6?style=for-the-badge)](./PROJECT_WORKBENCH.md)
+[![OCTO AI](https://img.shields.io/badge/Try-OCTO_AI-263B62?style=for-the-badge)](https://dapperdude404.github.io/octo/app/)
+[![Repositories](https://img.shields.io/badge/Browse-Repositories-151B29?style=for-the-badge)](https://github.com/dapperdude404?tab=repositories)
+
 </div>
 
 ---
 
-### ✦ About me
+### 🏠 Welcome to my developer workspace
 
-- 🎓 Studying **M.Tech in Artificial Intelligence** at **Amity University, Lucknow**.
-- 🔬 Interested in **explainable AI, machine learning, neural networks, edge AI, TinyML, and RAG architectures**.
-- 🛠️ Building web tools and practical software with **Python, JavaScript, Node.js, and relational databases**.
-- 📄 Learning through research papers, laboratory implementations, experiments, and applied projects.
-- 🌐 Portfolio: **[AI & Engineering Journey](https://ai-journey-engineering-portfolio.leafyhutch64.chatgpt.site)**
+This profile is my **digital workbench and app kitchen**: a place to document ideas, build useful tools, test what works and share source code with clear limitations.
 
-### 🚀 Featured build: AI Octopus
+`Research → Prototype → Engineer → Test → Review → Release`
+
+| 🧠 Research bench | 🛠️ Build bench | 🧪 Test bench | 📦 Release shelf |
+|:--|:--|:--|:--|
+| ML, explainability, TinyML, evaluation | Python, JavaScript, APIs, databases | Unit tests, regressions, CI, user feedback | Web demos, Android debug builds, versioned source |
+
+> **Engineering principle:** A successful build is not the same as a validated product. I separate demos, research prototypes and production-ready releases.
+
+### 🚀 Featured builds
 
 <table>
 <tr>
-<td width="65%" valign="top">
+<td width="50%" valign="top">
 
-**[AI Octopus — Writing & Document Workspace](https://github.com/dapperdude404/octo)**
+#### 🐙 [OCTO AI](https://github.com/dapperdude404/octo)
+**Writing intelligence · Document Studio · Academic research foundation**
 
-An evolving web + Android project bringing together writing-pattern analysis, clarity edits, grammar review, document utilities, and optional provider-based checks.
+A full-stack writing and document workspace with local clarity/grammar tools, PDF/DOCX utilities, optional authorized provider integrations and an Android debug build.
 
-- **Document Studio:** PDF/DOCX text imports; DOCX, TXT, HTML, Markdown, and JSON text exports; browser print-to-PDF
-- **Design:** user-selectable Aurora, Plasma, and Solar palettes
-- **Stack:** Node.js, Express, PostgreSQL, Prisma, Capacitor
-- **Delivery:** GitHub Pages, Render API, GitHub Releases, Android debug builds
+**Stack:** JavaScript · Node.js · Express · Prisma · PostgreSQL · Capacitor
 
-The browser's writing-pattern score is **heuristic**, not proof of authorship. Optional third-party services require configured API credentials.
+[**Live web app**](https://dapperdude404.github.io/octo/app/) · [**Source**](https://github.com/dapperdude404/octo) · [**Releases**](https://github.com/dapperdude404/octo/releases)
 
-<p>
-<a href="https://dapperdude404.github.io/octo/app/"><img alt="Live demo" src="https://img.shields.io/badge/OPEN-LIVE_DEMO-20b8b4?style=for-the-badge"/></a>
-<a href="https://github.com/dapperdude404/octo"><img alt="Source repository" src="https://img.shields.io/badge/VIEW-SOURCE-3a5070?style=for-the-badge"/></a>
-</p>
+<sub>Writing-pattern scores are heuristic, not verified AI-authorship probabilities. Academic V5 remains an evolving project.</sub>
+
 </td>
-<td width="35%" valign="top">
+<td width="50%" valign="top">
 
-**Project snapshot**
+#### 🌿 [SmartPlant AI](https://github.com/dapperdude404/tinyguard-ai)
+**Plant leaf health research · Deep learning**
 
-| Area | Focus |
-|:--|:--|
-| Web | Writing workspace |
-| Mobile | Android debug build |
-| Docs | PDF / DOCX tools |
-| API | Node.js / Express |
-| Data | PostgreSQL |
-| Themes | Aurora / Plasma / Solar |
+Research-oriented leaf classification with a lightweight CNN, image-analysis features and a Streamlit interface.
+
+**Stack:** Python · PyTorch · MobileNetV3-Small · Streamlit
+
+[**Try the demo**](https://tinyguard-ai-rhqchfw8wkoqetj3zcwcsd.streamlit.app/) · [**Research & source**](https://github.com/dapperdude404/tinyguard-ai)
+
+<sub>Research prototype — not a certified agricultural diagnostic system.</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+#### 🧠 [AI Balance Buddy](https://github.com/dapperdude404/ai-balance-buddy)
+**Explainable machine learning · Educational AI**
+
+A study-oriented prototype exploring AI reliance and self-regulated learning with transparent model comparisons and explanations.
+
+**Stack:** Python · Streamlit · scikit-learn · XGBoost · SHAP
+
+[**Try the demo**](https://ai-balance-buddy-efjzcwv3ohhckmzbuaapcp.streamlit.app/) · [**Source**](https://github.com/dapperdude404/ai-balance-buddy)
+
+<sub>Current documented research demonstration uses synthetic profiles; not a validated individual assessment.</sub>
+
+</td>
+<td valign="top">
+
+#### 💻 [AI Laptop Manager](https://github.com/dapperdude404/ai-laptop-manager)
+**Windows diagnostics · Safe PC care**
+
+A local Windows utility for system visibility, storage inspection and deliberately guarded cleanup workflows.
+
+**Stack:** Python · Windows
+
+[**Browse source**](https://github.com/dapperdude404/ai-laptop-manager)
+
+<sub>Rules-based prototype, not an autonomous agent or antivirus. Device testing is required.</sub>
 
 </td>
 </tr>
 </table>
 
-### 🧩 Projects & work
+#### 🍲 [Swaadfolio — The Recipe App](https://github.com/dapperdude404/swaadfolio)
 
-| Project | What I'm exploring |
-|:--|:--|
-| **[AI Octopus](https://github.com/dapperdude404/octo)** | AI-assisted writing workflows, document tools, web/Android deployment, and practical full-stack engineering |
-| **AS Solar Geek** | Solar-product commerce interface, product management, customer/order workflows, and reporting concepts |
-| **Online Library Management System** | Software-project scheduling, resource planning, and ProjectLibre work |
-| **M.Tech AI laboratory work** | Regression, KNN, clustering, preprocessing, neural networks, and IoT/edge deployment concepts |
+A beginner-friendly **Indian recipe collection** with ingredient search, regional browsing, favorites and personal recipe editing. Built as a static web app with local browser storage.
 
-### 🧠 Research & academic focus
+**Stack:** HTML · CSS · JavaScript · Local-first UI
 
-<table>
-<tr><td valign="top" width="50%">
+[**Explore the project**](https://github.com/dapperdude404/swaadfolio) · [**Read the recipe catalogue**](https://github.com/dapperdude404/swaadfolio#indian-edition)
 
-**Artificial Intelligence**
+### 🧰 The App Kitchen — how I work
 
-- Machine learning & data mining
-- Model evaluation and preprocessing
-- CNNs, neural networks & deep learning
-- TinyML and edge AI
-- Explainability and RAG architectures
+| Stage | What I focus on | Example |
+|:--|:--|:--|
+| **01 · Discover** | User problem, research question, measurable goal | Writing workflow, plant-health image study |
+| **02 · Prototype** | Small working interface and initial data flow | Streamlit or static web prototype |
+| **03 · Build** | Frontend, backend, API contracts, database | Express + Prisma or Python applications |
+| **04 · Verify** | Error handling, tests, accessibility, evidence | CI, Android builds, document import regressions |
+| **05 · Share** | Demos, documentation, release notes | GitHub Pages, Streamlit, tagged builds |
+| **06 · Improve** | User feedback, reproducible bug fixes, new research | Issues and reviewed pull requests |
 
-</td><td valign="top" width="50%">
+**[Open the full Project Workbench →](./PROJECT_WORKBENCH.md)**
 
-**Engineering & practice**
+### 🔬 Research interests & academic work
 
-- Python, NumPy, Pandas, SciPy
-- Scikit-learn, PyTorch, TensorFlow
-- JavaScript, Node.js, Git/GitHub
-- PostgreSQL, MySQL & Prisma
-- Project planning, documentation, testing
-
-</td></tr>
-</table>
+- **M.Tech in Artificial Intelligence** at **Amity University, Lucknow**.
+- **Explainable AI and model evaluation:** interpretability, trustworthy metrics, dataset provenance, practical experiments.
+- **Applied deep learning:** CNNs, image classification, edge inference and TinyML.
+- **Human–AI interaction:** writing tools, academic workflow design, transparent feedback and research ethics.
+- **Software engineering:** practical UI design, API validation, databases, testing and repeatable deployment.
 
 <details>
-<summary><strong>📚 Explore my M.Tech coursework & lab notes</strong></summary>
+<summary><strong>📚 Expand: coursework and laboratory notes</strong></summary>
 
-<br/>
+My study notes include machine learning and data mining, neural networks, software project management, IoT/edge deployment and applied research methods.
 
-My academic work includes:
-
-1. **Machine Learning & Data Mining:** linear regression, KNN, K-means, hierarchical clustering, entropy, and feature preprocessing.
-2. **Neural Networks & Edge AI:** convolutional architectures, ANN pipelines, pixel representations, and TinyML quantization.
-3. **Advanced Software Project Management:** COCOMO II, function points, PERT/CPM, and earned-value metrics.
-4. **Professional Communication:** persuasive communication, message framing, and evidence-based decision-making.
-5. **German A1:** vocabulary, verb conjugation, self-introductions, and time expressions.
-
-📖 **[Read the detailed academic portfolio and working examples](./M.Tech%20AI%20Portfolio%20README.md)**
+**[Explore my M.Tech AI portfolio and notes](./M.Tech%20AI%20Portfolio%20README.md)**
 
 </details>
 
-### 🛠️ Toolbelt
+### 💻 Tools I use
 
 <div align="center">
-  <img alt="Python" src="https://skillicons.dev/icons?i=python,java,js,nodejs,html,css,postgres,mysql,prisma,git,github,androidstudio,linux,py,pytorch,tensorflow&amp;perline=8"/>
+<img alt="Python, JavaScript, Node.js, HTML, CSS, PostgreSQL, Git and GitHub technology icons" src="https://skillicons.dev/icons?i=python,java,js,nodejs,html,css,postgres,mysql,prisma,git,github,androidstudio,linux,pytorch,tensorflow&perline=8" />
 </div>
 
-### 🌐 Connect
+**Programming:** Python, JavaScript, Java, SQL  
+**AI/ML:** PyTorch, TensorFlow, scikit-learn, data preprocessing, evaluation  
+**Web & backend:** HTML/CSS, Node.js, Express, REST APIs, Prisma, PostgreSQL  
+**Engineering:** Git, GitHub Actions, Docker, Capacitor, Windows and Linux workflows
 
-<div align="center">
-  <a href="https://github.com/dapperdude404">GitHub</a>
-  &nbsp;•&nbsp;
-  <a href="https://ai-journey-engineering-portfolio.leafyhutch64.chatgpt.site">Portfolio</a>
-  &nbsp;•&nbsp;
-  <a href="https://www.instagram.com/singh_shab_whole_night/">Instagram</a>
-  &nbsp;•&nbsp;
-  <a href="https://www.snapchat.com/add/mariya_luis22">Snapchat</a>
-</div>
+### 📍 Find your way around
+
+| I want to… | Start here |
+|:--|:--|
+| Try a writing application | [OCTO AI web demo](https://dapperdude404.github.io/octo/app/) |
+| Explore ML/deep learning | [SmartPlant AI](https://github.com/dapperdude404/tinyguard-ai) or [AI Balance Buddy](https://github.com/dapperdude404/ai-balance-buddy) |
+| Inspect PC utility code | [AI Laptop Manager](https://github.com/dapperdude404/ai-laptop-manager) |
+| Browse the Indian recipe project | [Swaadfolio](https://github.com/dapperdude404/swaadfolio) |
+| Read development standards and project roadmaps | [Project Workbench](./PROJECT_WORKBENCH.md) |
+| Review all public repositories | [GitHub repositories](https://github.com/dapperdude404?tab=repositories) |
+
+### 🤝 Connect & collaborate
+
+[**Portfolio**](https://ai-journey-engineering-portfolio.leafyhutch64.chatgpt.site) · [**GitHub**](https://github.com/dapperdude404) · [**OCTO AI Issues**](https://github.com/dapperdude404/octo/issues)
+
+For a bug or feature request, please include **steps to reproduce, expected behavior, actual behavior, and the app version**. Never post passwords, API keys or private documents in public issues.
 
 ---
 
-<div align="center"><sub>Curiosity → Research → Build → Test → Improve · Profile curated for clarity, with academic details preserved in the companion portfolio README.</sub></div>
+<div align="center">
+
+<sub>**Curiosity → Research → Build → Test → Improve** · Projects are presented with their actual scope and validation limits.</sub>
+
+</div>
