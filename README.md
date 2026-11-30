@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/aryan-ai-banner.svg" alt="Aryan Sengar — AI Research and Engineering" width="100%" />
+<img src="./assets/arena-v2.svg" alt="Aryan Sengar — AI Research and Engineering" width="100%" />
 
 # Aryan Sengar | Developer Arena
 
@@ -136,16 +136,34 @@ My study notes include machine learning and data mining, neural networks, softwa
 
 </details>
 
-## 05 / Technology stack
+## 05 / Advanced engineering stack
+
+### Applied in documented projects
+
+| Engineering domain | Technologies |
+|:--|:--|
+| AI & ML | Python, PyTorch, TensorFlow, scikit-learn, XGBoost, SHAP, MobileNetV3 |
+| Backend & data | FastAPI, Node.js, Express, Prisma, PostgreSQL, REST, JSON |
+| Frontend | HTML, CSS, JavaScript, Streamlit |
+| Mobile | Flutter, Dart, Capacitor, Android tooling |
+| Automation | Python scripts, shell commands, YAML, GitHub Actions, Git |
+| Deployment | Render, Streamlit, GitHub Pages |
 
 <div align="center">
-<img alt="Python, JavaScript, Node.js, HTML, CSS, PostgreSQL, Git and GitHub technology icons" src="https://skillicons.dev/icons?i=python,java,js,nodejs,html,css,postgres,mysql,prisma,git,github,androidstudio,linux,pytorch,tensorflow&perline=8" />
+<img alt="Applied engineering technologies" src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,fastapi,nodejs,express,prisma,postgres,html,css,js,flutter,dart,git,githubactions&amp;perline=8" />
 </div>
 
-**Programming:** Python, JavaScript, Java, SQL  
-**AI/ML:** PyTorch, TensorFlow, scikit-learn, data preprocessing, evaluation  
-**Web & backend:** HTML/CSS, Node.js, Express, REST APIs, Prisma, PostgreSQL  
-**Engineering:** Git, GitHub Actions, Docker, Capacitor, Windows and Linux workflows
+### Research and learning roadmap
+
+C, C++, Rust, Go, TypeScript, Kotlin, PowerShell, Bash, ONNX, Transformers, RAG, React, Next.js, Redis, Kubernetes, Terraform and cloud infrastructure. These are exploration interests, not claims of production proficiency.
+
+### Public engineering telemetry
+
+[Public repository dashboard and release tracker](./PUBLIC_DASHBOARD.md)
+
+<img src="./assets/public-activity.svg" alt="Recent public push event activity" width="100%" />
+
+The dashboard uses anonymous public GitHub endpoints. Activity is a limited sample of public push events, not a complete contribution calendar. Private repositories and private contribution counts are excluded.
 
 ## 06 / Explore the workspace
 
