@@ -2,9 +2,9 @@
 
 <img src="./assets/aryan-ai-banner.svg" alt="Aryan Sengar — AI Research and Engineering" width="100%" />
 
-# Hi, I'm Aryan 👋
+# Aryan Sengar | Developer Arena
 
-**M.Tech Artificial Intelligence · Research-minded developer · Practical software builder**
+**AI Engineering · Applied Research · Full-stack Product Development**
 
 *I turn research ideas into testable applications — from machine learning experiments to web, Android and Windows tools.*
 
@@ -17,9 +17,13 @@
 
 ---
 
-### 🏠 Welcome to my developer workspace
+## 01 / Developer Arena
 
-This profile is my **digital workbench and app kitchen**: a place to document ideas, build useful tools, test what works and share source code with clear limitations.
+A research-driven engineering workspace where ideas become reproducible experiments, usable applications and documented releases.
+
+**M.Tech Artificial Intelligence · Amity University, Lucknow**
+
+[Research & academic work](#04--research--academic-work) · [Featured products](#02--product-showcase) · [Engineering workflow](#03--engineering-workflow)
 
 `Research → Prototype → Engineer → Test → Review → Release`
 
@@ -29,7 +33,29 @@ This profile is my **digital workbench and app kitchen**: a place to document id
 
 > **Engineering principle:** A successful build is not the same as a validated product. I separate demos, research prototypes and production-ready releases.
 
-### 🚀 Featured builds
+## 02 / Product showcase
+
+| Product | Domain | Delivery |
+|:--|:--|:--|
+| OCTO AI | Writing & document engineering | [Web demo](https://dapperdude404.github.io/octo/app/) |
+| SmartPlant AI | Computer vision | Research demo |
+| AI Balance Buddy | Explainable ML | Research demo |
+| AI Laptop Manager | Windows utilities | Source prototype |
+| Swaadfolio | Consumer web applications | Source prototype |
+| INKVERSE | Digital publishing | [Web preview](https://inkverse-evolution.onrender.com) |
+
+### Project details
+
+#### INKVERSE™ — Digital storytelling platform
+
+A mobile-friendly manga and manhwa publishing prototype by ARYAN SINGH STUDIO, with a FastAPI backend, Flutter reader development and creator tooling.
+
+**Stack:** Python · FastAPI · Flutter · JavaScript · Render
+
+[Explore the web preview](https://inkverse-evolution.onrender.com)
+
+> Private source repository; illustrated content and installable Android release remain under development.
+
 
 #### 🐙 [OCTO AI — Writing & Document Studio](https://github.com/dapperdude404/octo)
 
@@ -80,7 +106,7 @@ A beginner-friendly **Indian recipe collection** with ingredient search, regiona
 
 [**Explore the project**](https://github.com/dapperdude404/swaadfolio) · [**Read the recipe catalogue**](https://github.com/dapperdude404/swaadfolio#indian-edition)
 
-### 🧰 The App Kitchen — how I work
+## 03 / Engineering workflow
 
 | Stage | What I focus on | Example |
 |:--|:--|:--|
@@ -93,7 +119,7 @@ A beginner-friendly **Indian recipe collection** with ingredient search, regiona
 
 **[Open the full Project Workbench →](./PROJECT_WORKBENCH.md)**
 
-### 🔬 Research interests & academic work
+## 04 / Research & academic work
 
 - **M.Tech in Artificial Intelligence** at **Amity University, Lucknow**.
 - **Explainable AI and model evaluation:** interpretability, trustworthy metrics, dataset provenance, practical experiments.
@@ -110,7 +136,7 @@ My study notes include machine learning and data mining, neural networks, softwa
 
 </details>
 
-### 💻 Tools I use
+## 05 / Technology stack
 
 <div align="center">
 <img alt="Python, JavaScript, Node.js, HTML, CSS, PostgreSQL, Git and GitHub technology icons" src="https://skillicons.dev/icons?i=python,java,js,nodejs,html,css,postgres,mysql,prisma,git,github,androidstudio,linux,pytorch,tensorflow&perline=8" />
@@ -121,7 +147,7 @@ My study notes include machine learning and data mining, neural networks, softwa
 **Web & backend:** HTML/CSS, Node.js, Express, REST APIs, Prisma, PostgreSQL  
 **Engineering:** Git, GitHub Actions, Docker, Capacitor, Windows and Linux workflows
 
-### 📍 Find your way around
+## 06 / Explore the workspace
 
 | I want to… | Start here |
 |:--|:--|
@@ -132,7 +158,7 @@ My study notes include machine learning and data mining, neural networks, softwa
 | Read development standards and project roadmaps | [Project Workbench](./PROJECT_WORKBENCH.md) |
 | Review all public repositories | [GitHub repositories](https://github.com/dapperdude404?tab=repositories) |
 
-### 🤝 Connect & collaborate
+## 07 / Connect & collaborate
 
 [**Portfolio**](https://ai-journey-engineering-portfolio.leafyhutch64.chatgpt.site) · [**GitHub**](https://github.com/dapperdude404) · [**OCTO AI Issues**](https://github.com/dapperdude404/octo/issues)
 
