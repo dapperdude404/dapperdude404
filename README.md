@@ -2,7 +2,7 @@
 
 <img src="./assets/arena-v2.svg" alt="Aryan Sengar — AI Research and Engineering" width="100%" />
 
-# Aryan Sengar | Developer Arena
+# Aryan Sengar · AI Innovation Lab
 
 **AI Engineering · Applied Research · Full-stack Product Development**
 
@@ -17,13 +17,13 @@
 
 ---
 
-## 01 / Developer Arena
+## 01 / Mission control
 
 A research-driven engineering workspace where ideas become reproducible experiments, usable applications and documented releases.
 
 **M.Tech Artificial Intelligence · Amity University, Lucknow**
 
-[Research & academic work](#04--research--academic-work) · [Featured products](#02--product-showcase) · [Engineering workflow](#03--engineering-workflow)
+[Research](#04--research--academic-work) · [Products](#02--product-showcase) · [Engineering](#03--engineering-workflow) · [Public telemetry](./PUBLIC_DASHBOARD.md)
 
 `Research → Prototype → Engineer → Test → Review → Release`
 
@@ -35,6 +35,11 @@ A research-driven engineering workspace where ideas become reproducible experime
 
 ## 02 / Product showcase
 
+<div align="center">
+<img src="./assets/lab-products.svg" alt="Six featured products: OCTO AI, SmartPlant AI, AI Balance Buddy, AI Laptop Manager, Swaadfolio and INKVERSE" width="100%" />
+</div>
+
+
 | Product | Domain | Delivery |
 |:--|:--|:--|
 | OCTO AI | Writing & document engineering | [Web demo](https://dapperdude404.github.io/octo/app/) |
@@ -44,7 +49,11 @@ A research-driven engineering workspace where ideas become reproducible experime
 | Swaadfolio | Consumer web applications | Source prototype |
 | INKVERSE | Digital publishing | [Web preview](https://inkverse-evolution.onrender.com) |
 
-### Project details
+### Inside the lab
+
+<details>
+<summary><strong>Explore product architecture, demos and validation notes</strong></summary>
+
 
 #### INKVERSE™ — Digital storytelling platform
 
@@ -106,6 +115,8 @@ A beginner-friendly **Indian recipe collection** with ingredient search, regiona
 
 [**Explore the project**](https://github.com/dapperdude404/swaadfolio) · [**Read the recipe catalogue**](https://github.com/dapperdude404/swaadfolio#indian-edition)
 
+</details>
+
 ## 03 / Engineering workflow
 
 | Stage | What I focus on | Example |
@@ -136,7 +147,7 @@ My study notes include machine learning and data mining, neural networks, softwa
 
 </details>
 
-## 05 / Advanced engineering stack
+## 05 / Engineering arsenal
 
 ### Applied in documented projects
 
