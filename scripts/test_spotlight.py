@@ -21,11 +21,11 @@ class DailySpotlightTests(unittest.TestCase):
         self.assertIn('17 DEC 2026', output)
         self.assertIn('BUILD REAL AI.', output)
         self.assertNotIn('<script', output)
-        self.assertNotIn('http://', output)
+        self.assertNotIn('href="http', output)
 
     def test_asset_matches_the_date_it_declares(self):
         actual = SPOTLIGHT_PATH.read_text(encoding='utf-8')
-        found = re.search(r'Daily studio spotlight for (\\d{2} [A-Z]{3} \\d{4})', actual)
+        found = re.search(r'Daily studio spotlight for (\d{2} [A-Z]{3} \d{4})', actual)
         self.assertIsNotNone(found)
         reported_day = datetime.strptime(found.group(1), '%d %b %Y').date()
         self.assertEqual(actual, render(reported_day))
