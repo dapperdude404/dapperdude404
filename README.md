@@ -1,202 +1,145 @@
 <div align="center">
 
-<img src="./assets/arena-v2.svg" alt="Aryan Sengar — AI Research and Engineering" width="100%" />
+<img src="./assets/studio-v3.svg" width="100%" alt="Aryan Sengar — AI Engineering Studio: original cyan-violet developer studio artwork with an OCTO-inspired neural emblem" />
 
-# Aryan Sengar · AI Innovation Lab
+### Building intelligent products. One experiment at a time.
 
-**AI Engineering · Applied Research · Full-stack Product Development**
+**AI Engineer in development · Applied AI Research · Full-stack Product Prototypes**
 
-*I turn research ideas into testable applications — from machine learning experiments to web, Android and Windows tools.*
+*Exploring the intersection of on-device intelligence, thoughtful interfaces and real-world engineering.*
 
-[![Portfolio](https://img.shields.io/badge/Explore-Portfolio-0C9CA3?style=for-the-badge)](https://ai-journey-engineering-portfolio.leafyhutch64.chatgpt.site)
-[![Project Workbench](https://img.shields.io/badge/Enter-Project_Workbench-6766D6?style=for-the-badge)](./PROJECT_WORKBENCH.md)
-[![OCTO AI](https://img.shields.io/badge/Try-OCTO_AI-263B62?style=for-the-badge)](https://dapperdude404.github.io/octo/app/)
-[![Repositories](https://img.shields.io/badge/Browse-Repositories-151B29?style=for-the-badge)](https://github.com/dapperdude404?tab=repositories)
+[![Explore products](https://img.shields.io/badge/EXPLORE-THE%20STUDIO-56D9E0?style=for-the-badge&labelColor=0C1525&color=18A9AF)](./PROJECT_WORKBENCH.md)
+[![OCTO AI](https://img.shields.io/badge/TRY-OCTO%20AI-9B87FF?style=for-the-badge&labelColor=0C1525&color=7B63D8)](https://dapperdude404.github.io/octo/app/)
+[![Engineering portfolio](https://img.shields.io/badge/VIEW-PORTFOLIO-70BCFF?style=for-the-badge&labelColor=0C1525&color=4B83C6)](https://ai-journey-engineering-portfolio.leafyhutch64.chatgpt.site)
+[![Discuss a project](https://img.shields.io/badge/CONNECT-ON%20GITHUB-FFFFFF?style=for-the-badge&labelColor=0C1525&color=35465E)](https://github.com/dapperdude404)
 
 </div>
 
 ---
 
-## 01 / Mission control
+## 01 — The studio broadcast
 
-A research-driven engineering workspace where ideas become reproducible experiments, usable applications and documented releases.
+**A new creative engineering headline every day.** This is a curated editorial rotation, not an auto-generated claim about a release, client or achievement.
 
-**M.Tech Artificial Intelligence · Amity University, Lucknow**
+<div align="center">
+<img src="./assets/daily-spotlight.svg" width="100%" alt="Today's engineering studio spotlight, refreshed daily in India time" />
+</div>
 
-[Research](#04--research--academic-work) · [Products](#02--product-showcase) · [Engineering](#03--engineering-workflow) · [Public telemetry](./PUBLIC_DASHBOARD.md)
+**Our headline themes:** `EDGE AI` · `PRODUCT DESIGN` · `APPLIED RESEARCH` · `FULL-STACK` · `AUTOMATION` · `ENGINEERING CULTURE`
 
-`Research → Prototype → Engineer → Test → Review → Release`
+<sub>Refreshed by [GitHub Actions](./.github/workflows/arena-v2.yml) near **08:47 IST** daily, subject to GitHub's schedule delays. All artwork and copy are maintained in this repository. [How the billboard works](./STUDIO_GUIDE.md).</sub>
 
-| 🧠 Research bench | 🛠️ Build bench | 🧪 Test bench | 📦 Release shelf |
+## 02 — Welcome to the product lab
+
+> **Research it. Design it. Build it. Verify it.**
+>
+> I enjoy turning ideas into tested prototypes across software, applied machine learning and useful products. I distinguish research demos, development builds and validated releases instead of treating every green CI check as a production launch.
+
+| 🧠 AI + research | 🧩 Full-stack products | 📱 On-device engineering | 🔎 Quality + delivery |
 |:--|:--|:--|:--|
-| ML, explainability, TinyML, evaluation | Python, JavaScript, APIs, databases | Unit tests, regressions, CI, user feedback | Web demos, Android debug builds, versioned source |
+| Model evaluation, explainability, computer vision | UX, APIs, databases, document systems | Android, inference experiments, local-first tools | Tests, review, reproducible results, release discipline |
 
-> **Engineering principle:** A successful build is not the same as a validated product. I separate demos, research prototypes and production-ready releases.
-
-## 02 / Product showcase
+**Current focus:** M.Tech Artificial Intelligence at **Amity University, Lucknow** · applied ML · mobile and edge AI · developer tooling.
 
 <div align="center">
-<img src="./assets/lab-products.svg" alt="Six featured products: OCTO AI, SmartPlant AI, AI Balance Buddy, AI Laptop Manager, Swaadfolio and INKVERSE" width="100%" />
+<img src="./assets/lab-products.svg" width="100%" alt="Six highlighted project families: OCTO AI, SmartPlant AI, AI Balance Buddy, Laptop Manager, Swaadfolio and INKVERSE" />
 </div>
 
+## 03 — Featured products
 
-| Product | Domain | Delivery |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🐙 OCTO AI · Writing & Document Studio</h3>
+      <p><b>Web · Android development · Node.js · PostgreSQL</b></p>
+      <p>Document workflows, PDF tools, writing assistance and experiments in local on-device AI. Android features and model performance require real-device testing.</p>
+      <a href="https://github.com/dapperdude404/octo">Source</a> · <a href="https://dapperdude404.github.io/octo/app/">Web workspace</a> · <a href="https://github.com/dapperdude404/octo/releases">Tagged releases</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌿 SmartPlant AI · Computer Vision</h3>
+      <p><b>Python · PyTorch · Streamlit</b></p>
+      <p>A plant-leaf image classification research prototype, with model evaluation and transparent limits. Not a certified crop diagnostic service.</p>
+      <a href="https://github.com/dapperdude404/tinyguard-ai">Research & source</a> · <a href="https://tinyguard-ai-rhqchfw8wkoqetj3zcwcsd.streamlit.app/">Demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 AI Balance Buddy · Explainable ML</h3>
+      <p><b>Python · scikit-learn · SHAP · XGBoost</b></p>
+      <p>An educational AI-reliance research demonstration with interpretable models. Existing example profiles are synthetic, not clinically validated assessments.</p>
+      <a href="https://github.com/dapperdude404/ai-balance-buddy">Source</a> · <a href="https://ai-balance-buddy-efjzcwv3ohhckmzbuaapcp.streamlit.app/">Demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📖 INKVERSE · Creative Publishing</h3>
+      <p><b>Digital storytelling · Reader experiences · Creator tools</b></p>
+      <p>A manga/manhwa publishing prototype by ARYAN SINGH STUDIO. Private source and illustrated releases remain works in progress.</p>
+      <a href="https://inkverse-evolution.onrender.com">Web preview</a>
+    </td>
+  </tr>
+</table>
+
+**Also in the workshop:** [AI Laptop Manager](https://github.com/dapperdude404/ai-laptop-manager) · [Swaadfolio recipes](https://github.com/dapperdude404/swaadfolio) · [PromptTantu library](https://github.com/dapperdude404/prompttantu) · [NEXORA EV experiments](https://github.com/dapperdude404/nexora-ev)
+
+[**Explore the complete workbench →**](./PROJECT_WORKBENCH.md)
+
+## 04 — Engineering services & capabilities
+
+*An overview of what I build and study—not a claim of an established agency, paid engagements or certified services.*
+
+| Product line | Work I explore | Deliverables |
 |:--|:--|:--|
-| OCTO AI | Writing & document engineering | [Web demo](https://dapperdude404.github.io/octo/app/) |
-| SmartPlant AI | Computer vision | Research demo |
-| AI Balance Buddy | Explainable ML | Research demo |
-| AI Laptop Manager | Windows utilities | Source prototype |
-| Swaadfolio | Consumer web applications | Source prototype |
-| INKVERSE | Digital publishing | [Web preview](https://inkverse-evolution.onrender.com) |
+| **AI product prototyping** | Model-assisted workflows, evaluation, edge inference | Experiments, demos, model cards |
+| **Web & API engineering** | Responsive frontend, backend contracts, persistence | Applications, APIs, tests |
+| **Android & device software** | Capacitor, Kotlin integration, local-first tools | Debug APKs, device benchmarks |
+| **Research engineering** | XAI, ML pipelines, reproducibility, scientific writing | Reproducible studies and reports |
+| **Developer experience** | Automation, CI, test infrastructure, documentation | Maintainable repositories and build workflows |
 
-### Inside the lab
+**The approach:** `DISCOVER → DESIGN → PROTOTYPE → IMPLEMENT → TEST → DOCUMENT → REVIEW → RELEASE`
 
-<details>
-<summary><strong>Explore product architecture, demos and validation notes</strong></summary>
+Need a technical deep dive? [Project Workbench](./PROJECT_WORKBENCH.md) · [M.Tech AI portfolio](./M.Tech%20AI%20Portfolio%20README.md)
 
-
-#### INKVERSE™ — Digital storytelling platform
-
-A mobile-friendly manga and manhwa publishing prototype by ARYAN SINGH STUDIO, with a FastAPI backend, Flutter reader development and creator tooling.
-
-**Stack:** Python · FastAPI · Flutter · JavaScript · Render
-
-[Explore the web preview](https://inkverse-evolution.onrender.com)
-
-> Private source repository; illustrated content and installable Android release remain under development.
-
-
-#### 🐙 [OCTO AI — Writing & Document Studio](https://github.com/dapperdude404/octo)
-
-A full-stack writing and document workspace with local clarity/grammar tools, PDF/DOCX utilities, optional authorized provider integrations and an Android debug build.
-
-**Stack:** JavaScript · Node.js · Express · Prisma · PostgreSQL · Capacitor
-
-[Live web app](https://dapperdude404.github.io/octo/app/) · [Source](https://github.com/dapperdude404/octo) · [Releases](https://github.com/dapperdude404/octo/releases)
-
-> Local writing-pattern scores are heuristic, not verified AI-authorship probabilities. Academic V5 remains an evolving project.
-
-#### 🌿 [SmartPlant AI — Plant Leaf Research](https://github.com/dapperdude404/tinyguard-ai)
-
-Research-oriented leaf classification with a lightweight CNN, image-analysis features and a Streamlit interface.
-
-**Stack:** Python · PyTorch · MobileNetV3-Small · Streamlit
-
-[Try the demo](https://tinyguard-ai-rhqchfw8wkoqetj3zcwcsd.streamlit.app/) · [Research & source](https://github.com/dapperdude404/tinyguard-ai)
-
-> Research prototype — not a certified agricultural diagnostic system.
-
-#### 🧠 [AI Balance Buddy — Educational AI Research](https://github.com/dapperdude404/ai-balance-buddy)
-
-A study-oriented prototype exploring AI reliance and self-regulated learning with transparent model comparisons and explanations.
-
-**Stack:** Python · Streamlit · scikit-learn · XGBoost · SHAP
-
-[Try the demo](https://ai-balance-buddy-efjzcwv3ohhckmzbuaapcp.streamlit.app/) · [Source](https://github.com/dapperdude404/ai-balance-buddy)
-
-> The current documented research demonstration uses synthetic profiles; it is not a validated individual assessment.
-
-#### 💻 [AI Laptop Manager — Windows PC Care](https://github.com/dapperdude404/ai-laptop-manager)
-
-A local Windows utility for system visibility, storage inspection and deliberately guarded cleanup workflows.
-
-**Stack:** Python · Windows
-
-[Browse source](https://github.com/dapperdude404/ai-laptop-manager)
-
-> Rules-based prototype, not an autonomous agent or antivirus. Device testing is required.
-
-
-#### 🍲 [Swaadfolio — The Recipe App](https://github.com/dapperdude404/swaadfolio)
-
-A beginner-friendly **Indian recipe collection** with ingredient search, regional browsing, favorites and personal recipe editing. Built as a static web app with local browser storage.
-
-**Stack:** HTML · CSS · JavaScript · Local-first UI
-
-[**Explore the project**](https://github.com/dapperdude404/swaadfolio) · [**Read the recipe catalogue**](https://github.com/dapperdude404/swaadfolio#indian-edition)
-
-</details>
-
-## 03 / Engineering workflow
-
-| Stage | What I focus on | Example |
-|:--|:--|:--|
-| **01 · Discover** | User problem, research question, measurable goal | Writing workflow, plant-health image study |
-| **02 · Prototype** | Small working interface and initial data flow | Streamlit or static web prototype |
-| **03 · Build** | Frontend, backend, API contracts, database | Express + Prisma or Python applications |
-| **04 · Verify** | Error handling, tests, accessibility, evidence | CI, Android builds, document import regressions |
-| **05 · Share** | Demos, documentation, release notes | GitHub Pages, Streamlit, tagged builds |
-| **06 · Improve** | User feedback, reproducible bug fixes, new research | Issues and reviewed pull requests |
-
-**[Open the full Project Workbench →](./PROJECT_WORKBENCH.md)**
-
-## 04 / Research & academic work
-
-- **M.Tech in Artificial Intelligence** at **Amity University, Lucknow**.
-- **Explainable AI and model evaluation:** interpretability, trustworthy metrics, dataset provenance, practical experiments.
-- **Applied deep learning:** CNNs, image classification, edge inference and TinyML.
-- **Human–AI interaction:** writing tools, academic workflow design, transparent feedback and research ethics.
-- **Software engineering:** practical UI design, API validation, databases, testing and repeatable deployment.
-
-<details>
-<summary><strong>📚 Expand: coursework and laboratory notes</strong></summary>
-
-My study notes include machine learning and data mining, neural networks, software project management, IoT/edge deployment and applied research methods.
-
-**[Explore my M.Tech AI portfolio and notes](./M.Tech%20AI%20Portfolio%20README.md)**
-
-</details>
-
-## 05 / Engineering arsenal
-
-### Applied in documented projects
-
-| Engineering domain | Technologies |
-|:--|:--|
-| AI & ML | Python, PyTorch, TensorFlow, scikit-learn, XGBoost, SHAP, MobileNetV3 |
-| Backend & data | FastAPI, Node.js, Express, Prisma, PostgreSQL, REST, JSON |
-| Frontend | HTML, CSS, JavaScript, Streamlit |
-| Mobile | Flutter, Dart, Capacitor, Android tooling |
-| Automation | Python scripts, shell commands, YAML, GitHub Actions, Git |
-| Deployment | Render, Streamlit, GitHub Pages |
+## 05 — Tools of the trade
 
 <div align="center">
-<img alt="Applied engineering technologies" src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,fastapi,nodejs,express,prisma,postgres,html,css,js,flutter,dart,git,githubactions&amp;perline=8" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,fastapi,nodejs,express,prisma,postgres,html,css,js,flutter,dart,git,githubactions&amp;perline=8" alt="Technologies applied in documented projects: Python, ML frameworks, FastAPI, Node, databases, web frontend, Flutter, Git and GitHub Actions" />
 </div>
 
-### Research and learning roadmap
+**Applied in projects:** Python, PyTorch, TensorFlow, scikit-learn, XGBoost, SHAP, HTML/CSS/JavaScript, FastAPI, Node/Express, Prisma/PostgreSQL, Flutter/Dart, Capacitor and GitHub Actions.
 
-C, C++, Rust, Go, TypeScript, Kotlin, PowerShell, Bash, ONNX, Transformers, RAG, React, Next.js, Redis, Kubernetes, Terraform and cloud infrastructure. These are exploration interests, not claims of production proficiency.
+**Currently exploring:** Kotlin, local language models, RAG, ONNX, system performance, Rust, Go, DevOps and modern AI runtimes. *Learning interests are deliberately separate from proven project experience.*
 
-### Public engineering telemetry
+## 06 — Public engineering signals
 
-[Public repository dashboard and release tracker](./PUBLIC_DASHBOARD.md)
+<div align="center">
+<img src="./assets/public-activity.svg" width="100%" alt="Recent public GitHub PushEvent sample; not the full contribution calendar" />
+</div>
 
-<img src="./assets/public-activity.svg" alt="Recent public push event activity" width="100%" />
+[**Public repository dashboard & tagged release tracker →**](./PUBLIC_DASHBOARD.md)
 
-The dashboard uses anonymous public GitHub endpoints. Activity is a limited sample of public push events, not a complete contribution calendar. Private repositories and private contribution counts are excluded.
+This section uses **public GitHub API data only**. It does not expose private repositories, private contributions, account credentials or invented statistics. The activity graphic samples public push events; it is not a measure of total productivity.
 
-## 06 / Explore the workspace
+## 07 — Research desk
 
-| I want to… | Start here |
-|:--|:--|
-| Try a writing application | [OCTO AI web demo](https://dapperdude404.github.io/octo/app/) |
-| Explore ML/deep learning | [SmartPlant AI](https://github.com/dapperdude404/tinyguard-ai) or [AI Balance Buddy](https://github.com/dapperdude404/ai-balance-buddy) |
-| Inspect PC utility code | [AI Laptop Manager](https://github.com/dapperdude404/ai-laptop-manager) |
-| Browse the Indian recipe project | [Swaadfolio](https://github.com/dapperdude404/swaadfolio) |
-| Read development standards and project roadmaps | [Project Workbench](./PROJECT_WORKBENCH.md) |
-| Review all public repositories | [GitHub repositories](https://github.com/dapperdude404?tab=repositories) |
+My M.Tech AI interests include explainable machine learning, model reliability, neural networks, data mining, tiny/on-device ML and human–AI interaction. I value source quality, transparent limitations and repeatable experiments.
 
-## 07 / Connect & collaborate
+- [Academic portfolio and coursework](./M.Tech%20AI%20Portfolio%20README.md)
+- [Development standards and project roadmap](./PROJECT_WORKBENCH.md)
+- [Public source, activity and release index](./PUBLIC_DASHBOARD.md)
 
-[**Portfolio**](https://ai-journey-engineering-portfolio.leafyhutch64.chatgpt.site) · [**GitHub**](https://github.com/dapperdude404) · [**OCTO AI Issues**](https://github.com/dapperdude404/octo/issues)
-
-For a bug or feature request, please include **steps to reproduce, expected behavior, actual behavior, and the app version**. Never post passwords, API keys or private documents in public issues.
-
----
+## 08 — Let's build something useful
 
 <div align="center">
 
-<sub>**Curiosity → Research → Build → Test → Improve** · Projects are presented with their actual scope and validation limits.</sub>
+### Have an idea worth prototyping?
+
+**A good collaboration starts with a clear problem statement, realistic constraints and measurable acceptance criteria.**
+
+[![Browse all work](https://img.shields.io/badge/BROWSE-PROJECTS-63E4D9?style=for-the-badge&labelColor=0C1525)](https://github.com/dapperdude404?tab=repositories)
+[![Report a defect](https://img.shields.io/badge/REPORT-OCTO%20ISSUE-AF9BFF?style=for-the-badge&labelColor=0C1525)](https://github.com/dapperdude404/octo/issues)
+[![Contact](https://img.shields.io/badge/VIEW-GITHUB%20PROFILE-8EBBFF?style=for-the-badge&labelColor=0C1525)](https://github.com/dapperdude404)
+
+<sub>Independent product and research portfolio · Design artwork maintained in this repo · Never share credentials or private documents in public issues.</sub>
+
+**THINK DIFFERENTLY. BUILD RESPONSIBLY. SHIP WITH EVIDENCE.**
 
 </div>
