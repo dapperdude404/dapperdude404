@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-labelledby="title desc">
+<title id="title">Daily studio spotlight for 17 DEC 2026: BUILD REAL AI.</title>
+<desc id="desc">A curated daily editorial theme for the Aryan Sengar engineering portfolio. Date in IST.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102235"/><stop offset=".55" stop-color="#17294a"/><stop offset="1" stop-color="#24173e"/></linearGradient>
+  <linearGradient id="a" x2="1"><stop stop-color="#57eade"/><stop offset=".5" stop-color="#87b9ff"/><stop offset="1" stop-color="#c39aff"/></linearGradient>
+  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#70a5cf" opacity=".19"/></pattern>
+</defs>
+<rect width="1200" height="170" rx="16" fill="url(#bg)"/><rect width="1200" height="170" rx="16" fill="url(#dots)"/>
+<rect x="25" y="20" width="180" height="25" rx="12" fill="#254b57"/>
+<circle cx="41" cy="32.5" r="4.4" fill="#6bf9d2"/>
+<text x="55" y="37" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#afffed" letter-spacing="1.3">DAILY SPOTLIGHT</text>
+<text x="26" y="105" font-family="Arial,sans-serif" font-size="43" font-weight="800" letter-spacing="1" fill="#f6f8ff">BUILD REAL AI.</text>
+<text x="27" y="137" font-family="Arial,sans-serif" font-size="16" fill="#bdcee4">From local inference experiments to practical intelligence.</text>
+<rect x="835" y="24" width="338" height="123" rx="12" fill="#071321" fill-opacity=".57" stroke="#5a688e" stroke-opacity=".75"/>
+<text x="858" y="55" font-family="monospace" font-size="13" fill="#72ecdf" letter-spacing="1.5">TODAY'S FOCUS  /  17 DEC 2026</text>
+<text x="858" y="91" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#f7f8ff">EDGE INTELLIGENCE</text>
+<rect x="857" y="109" width="275" height="2" rx="1" fill="url(#a)"/>
+<text x="858" y="131" font-family="monospace" font-size="12" fill="#bba5ff">OCTO AI  /  DAPPERDUDE404</text>
+<rect x="1" y="1" width="1198" height="168" rx="15" fill="none" stroke="#546885" stroke-opacity=".8"/>
+</svg>
