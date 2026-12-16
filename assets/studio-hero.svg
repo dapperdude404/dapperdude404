@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">ARYAN SINGH STUDIO — AI Engineering &amp; Digital Products</title>
+<desc id="desc">Midnight technology studio with cyan and violet glow, typographic identity and a geometric octopus intelligence emblem</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080E20"/><stop offset=".55" stop-color="#101A32"/><stop offset="1" stop-color="#19133A"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#19E2ED"/><stop offset=".55" stop-color="#818CF8"/><stop offset="1" stop-color="#E879F9"/></linearGradient>
+  <radialGradient id="aura"><stop stop-color="#5B4DC9" stop-opacity=".30"/><stop offset="1" stop-color="#5B4DC9" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#4F689A" opacity=".26"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<rect width="1200" height="390" rx="23" fill="url(#bg)"/>
+<rect width="1200" height="390" rx="23" fill="url(#dots)"/>
+<circle cx="1042" cy="172" r="265" fill="url(#aura)"/>
+<path d="M0 325Q390 228 700 310T1200 254" fill="none" stroke="#24BED9" stroke-width="2" opacity=".22"/>
+<path d="M0 346Q360 260 730 339T1200 285" fill="none" stroke="#8B5CF6" stroke-width="2" opacity=".35"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="58" y="49" width="222" height="32" rx="16" fill="#0D3C4C" stroke="#39DCE8" stroke-opacity=".65"/>
+<text x="169" y="70" text-anchor="middle" fill="#8FF8FE" font-size="13" font-weight="700" letter-spacing="2">INDEPENDENT AI STUDIO</text>
+<text x="58" y="153" fill="#F8FAFF" font-size="56" font-weight="800" letter-spacing="-1.5">ARYAN SINGH</text>
+<text x="58" y="215" fill="url(#accent)" font-size="60" font-weight="900" letter-spacing="5">STUDIO</text>
+<text x="60" y="255" fill="#C4D7EF" font-size="19">AI ENGINEERING   /   APPLIED RESEARCH   /   DIGITAL PRODUCTS</text>
+<rect x="60" y="278" width="546" height="3" rx="2" fill="url(#accent)"/>
+<text x="60" y="320" fill="#ACBCD5" font-size="16">Android &amp; web • On-device intelligence • Developer tooling</text>
+<text x="60" y="350" fill="#6DE5E9" font-size="13" font-weight="700" letter-spacing="2">RESEARCH  →  BUILD  →  VERIFY  →  SHIP</text>
+</g>
+<!-- Geometric octopus symbol: eight curved arms surrounding a central intelligence core -->
+<g transform="translate(965 181)" fill="none" stroke-linecap="round">
+<circle r="133" stroke="#818CF8" stroke-opacity=".33" stroke-dasharray="5 10" stroke-width="1.5"/>
+<circle r="105" stroke="#27D3E7" stroke-opacity=".27" stroke-width="2"/>
+<g stroke="url(#accent)" stroke-width="10">
+<path d="M-39 35C-76 45-103 22-116 49S-107 104-137 105"/>
+<path d="M-24 54C-55 83-47 125-83 136S-114 130-125 151"/>
+<path d="M-9 58C-12 90 10 123-6 152S-36 154-42 164"/>
+<path d="M39 35C76 45 103 22 116 49S107 104 137 105"/>
+<path d="M24 54C55 83 47 125 83 136S114 130 125 151"/>
+<path d="M9 58C12 90-10 123 6 152S36 154 42 164"/>
+<path d="M-44 7C-96-12-93-59-130-62S-145-44-155-32"/>
+<path d="M44 7C96-12 93-59 130-62S145-44 155-32"/>
+</g>
+<path d="M-61 0C-61-73 61-73 61 0L54 39Q0 81-54 39Z" fill="#182D50" stroke="#82D8FA" stroke-width="4"/>
+<circle cx="-24" cy="-1" r="10" fill="#2EE5F2"/><circle cx="24" cy="-1" r="10" fill="#2EE5F2"/>
+<path d="M-22 30Q0 43 22 30" stroke="#9AA9FE" stroke-width="3"/>
+<circle r="76" stroke="#5EEAD4" stroke-opacity=".22" stroke-width="13" filter="url(#glow)"/>
+</g>
+<rect x="795" y="15" width="385" height="359" rx="23" stroke="#94A3FF" stroke-opacity=".15" fill="none"/>
+</svg>
