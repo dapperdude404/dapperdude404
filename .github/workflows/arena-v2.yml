@@ -31,8 +31,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/arena.py
+      - run: python3 scripts/spotlight.py
       - run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add PUBLIC_DASHBOARD.md assets/public-activity.svg
-          git diff --cached --quiet || (git commit -m 'Refresh public Arena dashboard' && git push)
+          git add PUBLIC_DASHBOARD.md assets/public-activity.svg assets/daily-spotlight.svg
+          git diff --cached --quiet || (git commit -m 'Refresh public dashboard and daily studio spotlight' && git push)

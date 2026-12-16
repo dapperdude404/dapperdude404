@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Aryan Sengar — AI Engineering Studio</title>
+<desc id="desc">Premium midnight blue developer studio artwork with cyan-violet lighting, network circuitry and OCTO-inspired neural octopus emblem.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#060b16"/><stop offset=".56" stop-color="#101b30"/><stop offset="1" stop-color="#140e30"/></linearGradient>
+  <linearGradient id="a" x2="1"><stop stop-color="#52e7df"/><stop offset=".56" stop-color="#75a3ff"/><stop offset="1" stop-color="#b69aff"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#546cf6" stop-opacity=".34"/><stop offset="1" stop-color="#546cf6" stop-opacity="0"/></radialGradient>
+  <radialGradient id="teal"><stop stop-color="#29dbd0" stop-opacity=".24"/><stop offset="1" stop-color="#29dbd0" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="39" height="39" patternUnits="userSpaceOnUse"><path d="M39 0H0V39" stroke="#315273" stroke-width=".7" fill="none" opacity=".26"/></pattern>
+  <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1" fill="#69a7de" opacity=".20"/></pattern>
+  <filter id="blur"><feGaussianBlur stdDeviation="16"/></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+<circle cx="1000" cy="188" r="256" fill="url(#glow)"/>
+<circle cx="690" cy="325" r="250" fill="url(#teal)"/>
+<path d="M0 306 Q174 249 280 283 T590 292 T950 322 T1200 270" fill="none" stroke="#53ebdf" opacity=".43" stroke-width="2"/>
+<path d="M0 325 Q182 280 301 302 T651 310 T960 326 T1200 284" fill="none" stroke="#bc86ff" opacity=".43" stroke-width="2"/>
+<path d="M0 336 Q195 305 316 327 T650 325 T1030 337" fill="none" stroke="#609bff" opacity=".23"/>
+<g opacity=".9">
+  <rect x="48" y="42" rx="14" width="266" height="35" fill="#0c2e38" stroke="#3ca8ac"/>
+  <circle cx="67" cy="59" r="4" fill="#51edc8"/><text x="81" y="65" fill="#a3fff0" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="12" letter-spacing="2">DAPPERDUDE404 / STUDIO 03</text>
+</g>
+<text x="47" y="155" fill="#f5f7ff" font-family="Segoe UI,Arial,sans-serif" font-weight="800" font-size="61" letter-spacing="1.4">ARYAN SENGAR</text>
+<text x="49" y="196" fill="#cedbf0" font-family="Segoe UI,Arial,sans-serif" font-size="23">AI ENGINEERING  /  RESEARCH  /  PRODUCT DESIGN</text>
+<rect x="49" y="216" width="540" height="3" fill="url(#a)" rx="2"/>
+<text x="49" y="249" fill="#6ce7db" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2.7">FROM IDEAS TO ENGINEERED PRODUCTS.</text>
+<text x="49" y="286" fill="#9eb7d4" font-family="Segoe UI,Arial,sans-serif" font-size="16">LOCAL AI   •   MOBILE &amp; WEB   •   DEVELOPER TOOLS</text>
+<g transform="translate(972 174)">
+  <circle r="148" stroke="#6f89dc" opacity=".25" fill="none" stroke-dasharray="4 11"/>
+  <circle r="117" stroke="#4dd9d6" opacity=".32" fill="none"/>
+  <circle r="92" fill="#10233c" stroke="#547ed5" opacity=".88"/>
+  <circle r="72" fill="#152a46" stroke="#72e4e3" stroke-width="1.7"/>
+  <circle r="53" fill="#092339" stroke="#6dbeff" opacity=".85"/>
+  <g fill="none" stroke-linecap="round" stroke-width="11">
+    <path d="M-35 24 Q-100 14 -114 78 Q-140 106 -164 92" stroke="#54ccff"/>
+    <path d="M-27 40 Q-45 98 -10 111 Q23 134 50 110" stroke="#7f85ff"/>
+    <path d="M15 44 Q55 94 101 61 Q126 47 153 63" stroke="#a48bfc"/>
+    <path d="M35 24 Q89 10 89 -40 Q88 -65 112 -75" stroke="#59e0d6"/>
+  </g>
+  <g fill="#82f4f2"><circle cx="-164" cy="92" r="8"/><circle cx="50" cy="110" r="7"/><circle cx="153" cy="63" r="7"/><circle cx="112" cy="-75" r="6"/></g>
+  <path d="M-24 -9 Q0 -28 24 -9" stroke="#61edee" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <circle cx="-19" cy="3" r="7" fill="#64f7ee"/><circle cx="19" cy="3" r="7" fill="#64f7ee"/>
+  <path d="M-12 23 Q0 30 12 23" fill="none" stroke="#d8e7ff" stroke-width="3" stroke-linecap="round"/>
+  <g stroke="#75f3ec" fill="#0c2339"><circle cx="-112" cy="-82" r="6"/><circle cx="144" cy="-25" r="7"/><circle cx="127" cy="109" r="4"/></g>
+</g>
+<g fill="none" stroke="#5ea0f3" opacity=".38"><path d="M713 87 H818 L865 133"/><path d="M707 239 H809 L852 207"/><path d="M1013 318 H1086 V295 H1141"/></g>
+<g fill="#81f8ef"><circle cx="713" cy="87" r="4"/><circle cx="707" cy="239" r="4"/><circle cx="1141" cy="295" r="4"/></g>
+<text x="778" y="67" fill="#8ca9d3" font-family="monospace" font-size="12" letter-spacing="2">BUILD // VERIFY // SHIP</text>
+<rect x="1" y="1" width="1198" height="358" rx="23" fill="none" stroke="#4a617f" stroke-opacity=".45" stroke-width="2"/>
+</svg>
