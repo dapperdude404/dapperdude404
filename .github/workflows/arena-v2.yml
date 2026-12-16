@@ -5,7 +5,7 @@ on:
   pull_request:
   workflow_dispatch:
   schedule:
-    - cron: '17 3 * * *'
+    - cron: '17 3 * * *' # daily ~08:47 IST; GitHub schedules may be delayed
 permissions:
   contents: read
 jobs:
@@ -30,6 +30,12 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+      - run: python3 scripts/profile_pulse.py
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/daily-focus.svg
+          git diff --cached --quiet || (git commit -m 'Rotate studio editorial signal' && git push)
       - run: python3 scripts/arena.py
       - run: |
           git config user.name 'github-actions[bot]'
