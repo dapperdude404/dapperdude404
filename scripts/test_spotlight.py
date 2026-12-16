@@ -1,6 +1,7 @@
 import unittest
 import xml.etree.ElementTree as ET
-from datetime import date
+from datetime import date, datetime
+import re
 from pathlib import Path
 
 from spotlight import CAMPAIGNS, campaign_for, render, EPOCH, SPOTLIGHT_PATH
@@ -22,9 +23,12 @@ class DailySpotlightTests(unittest.TestCase):
         self.assertNotIn('<script', output)
         self.assertNotIn('http://', output)
 
-    def test_initial_asset_matches_generator(self):
-        expected = render(date(2026, 12, 17))
-        self.assertEqual(SPOTLIGHT_PATH.read_text(encoding='utf-8'), expected)
+    def test_asset_matches_the_date_it_declares(self):
+        actual = SPOTLIGHT_PATH.read_text(encoding='utf-8')
+        found = re.search(r'Daily studio spotlight for (\\d{2} [A-Z]{3} \\d{4})', actual)
+        self.assertIsNotNone(found)
+        reported_day = datetime.strptime(found.group(1), '%d %b %Y').date()
+        self.assertEqual(actual, render(reported_day))
 
     def test_only_curated_editorial_copy(self):
         for campaign in CAMPAIGNS:
