@@ -7,7 +7,7 @@
 
 Building useful AI, polished apps and research-backed software for the real world.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=1100&color=22D3EE&center=true&vCenter=true&width=780&height=48&lines=Full-Stack%20Development%20%7C%20AI%20%7C%20Embedded%20Systems;Machine%20Learning%20%7C%20On-Device%20AI;Android%20%7C%20Web%20%7C%20Cloud%20Engineering;Cybersecurity%20%7C%20Linux%20%7C%20Research;Building%20the%20Future%20with%20ARYAN%20SINGH%20STUDIO" width="100%" alt="Rotating focus: Full-Stack Development, AI, Embedded Systems, Machine Learning, Android, Cloud, Cybersecurity and Research" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=1100&color=22D3EE&center=true&vCenter=true&width=780&height=48&lines=Imagine.%20Engineer.%20Innovate.;Full-Stack%20%7C%20Building%20Beyond%20Boundaries;AI%20%7C%20Turning%20Intelligence%20into%20Impact;Embedded%20Systems%20%7C%20Where%20Code%20Meets%20Hardware;Research.%20Build.%20Break%20Limits." width="100%" alt="Imagine. Engineer. Innovate. — Full-Stack, AI, Embedded Systems and Research" />
 
 [![Explore OCTO AI](https://img.shields.io/badge/EXPLORE-OCTO_AI-8B5CF6?style=for-the-badge&logo=android&logoColor=white)](https://dapperdude404.github.io/octo/app/)
 [![Explore Portfolio](https://img.shields.io/badge/VIEW-PORTFOLIO-0891B2?style=for-the-badge)](https://ai-journey-engineering-portfolio.leafyhutch64.chatgpt.site)
