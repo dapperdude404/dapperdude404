@@ -20,24 +20,27 @@ Building useful AI, polished apps and research-backed software for the real worl
 
 ---
 
-### ✦ Daily studio signal
+## 01 / Studio Pulse
+*One rotating engineering theme. One project in focus.*
 
 <div align="center">
 <img src="./assets/daily-focus.svg" width="100%" alt="Daily rotating, editorial engineering focus and featured public project" />
 </div>
 
-> **What changes daily?** The editorial keywords and featured project in the banner are rotated by a scheduled GitHub Action. They are *themes*, not fabricated news, revenue, client results or claims of shipping a new release every day. GitHub Actions and image caching can delay updates.
+<sub>Daily editorial rotation via GitHub Actions. Themes and project highlights, not live news or release claims. Updates may be delayed by caching.</sub>
 
-### ⚡ What this studio builds
+## 02 / Mission Control
+*Intelligence, applications, research and engineering.*
 
 | 🧠 Artificial intelligence | 📱 Software products | 🧪 Research & engineering | 🛠️ Developer tooling |
 |---|---|---|---|
 | On-device LLMs, applied ML, explainability, inference experiments | Android apps, responsive web apps, document workflows | M.Tech AI experiments, model assessment, reproducible methods | Automation, GitHub Actions, CI, debugging and diagnostics |
 | *Human-centered, privacy-aware and evidence-led* | *Fast interfaces with real workflows* | *Measured claims and documented limits* | *Tests before releases* |
 
-### 🚀 The product showroom
+## 03 / Product Lab
+*From experiments to real-world applications.*
 
-<div align="center"><img src="./assets/lab-products.svg" width="100%" alt="OCTO AI, SmartPlant AI, AI Balance Buddy, Laptop Manager, Swaadfolio and INKVERSE project catalogue" /></div>
+<div align="center"><img src="./assets/lab-products.svg" width="100%" alt="Seven studio projects, including Balance Share" /></div>
 
 | Product | Positioning | Project / current evidence |
 |:--|:--|:--|
@@ -51,9 +54,16 @@ Building useful AI, polished apps and research-backed software for the real worl
 
 <sub>All work is presented according to its real stage. A web preview, prototype, debug APK or passing CI does not by itself establish a finished production product.</sub>
 
-### 🧬 Engineering DNA
+## 04 / Engineering DNA
+*The technology behind the ideas.*
 
-**Research → Review → Design → Develop → Test → Document → Release**
+<div align="center">
+
+`01 RESEARCH` → `02 DESIGN` → `03 BUILD` → `04 TEST` → `05 RELEASE`
+
+**Research-led development · Reproducible experiments · Guarded releases**
+
+</div>
 
 | Layer | Tools and practice |
 |:--|:--|
@@ -68,7 +78,8 @@ Rust, Go, C/C++, advanced Kotlin, LLM runtime optimization, RAG, ONNX, Linux sys
 
 </details>
 
-### 📡 Public engineering radar
+## 05 / Engineering Radar
+*Public development signals and project activity.*
 
 The profile automatically refreshes a public-only repository dashboard and a sampled push-activity visualization. These are public signals, **not** complete contribution counts, commercial performance or private-project insights.
 
@@ -76,7 +87,8 @@ The profile automatically refreshes a public-only repository dashboard and a sam
 
 <div align="center"><img src="./assets/public-activity.svg" width="100%" alt="Sample of recent public GitHub push events" /></div>
 
-### 🤝 Build, collaborate, connect
+## 06 / Connect & Collaborate
+*Build something meaningful.*
 
 This is an independent creator/developer studio portfolio, not a claim of a registered corporation, paid agency history, or verified commercial clients. For collaboration, feature requests or technical discussions, start from a public project issue or repository discussion.
 
@@ -86,4 +98,4 @@ This is an independent creator/developer studio portfolio, not a claim of a regi
 
 ---
 
-<div align="center"><strong>ARYAN SINGH STUDIO</strong> · Built with curiosity. Verified through engineering.<br/>© Independent developer portfolio · No fabricated metrics, testimonials or client logos.</div>
+<div align="center"><strong>ARYAN SINGH STUDIO</strong> · Imagine. Engineer. Innovate.<br/>© Independent developer portfolio · No fabricated metrics, testimonials or client logos.</div>
