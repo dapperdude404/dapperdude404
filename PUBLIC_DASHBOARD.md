@@ -7,6 +7,7 @@ Generated from anonymous public GitHub API data.
 | [ai-balance-buddy](https://github.com/dapperdude404/ai-balance-buddy) | Python | 0 | — |
 | [ai-laptop-manager](https://github.com/dapperdude404/ai-laptop-manager) | Python | 0 | — |
 | [aryan12245](https://github.com/dapperdude404/aryan12245) | — | 0 | — |
+| [balance-share](https://github.com/dapperdude404/balance-share) | Kotlin | 0 | — |
 | [blank-app](https://github.com/dapperdude404/blank-app) | Python | 0 | — |
 | [blank-app-1](https://github.com/dapperdude404/blank-app-1) | Python | 0 | — |
 | [botproject](https://github.com/dapperdude404/botproject) | — | 0 | — |
