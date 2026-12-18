@@ -15,9 +15,9 @@ Generated from anonymous public GitHub API data.
 | [dapperdude404](https://github.com/dapperdude404/dapperdude404) | Python | 0 | — |
 | [GetRoomie](https://github.com/dapperdude404/GetRoomie) | — | 0 | — |
 | [nexora-ev](https://github.com/dapperdude404/nexora-ev) | Kotlin | 0 | — |
-| [octa_android](https://github.com/dapperdude404/octa_android) | HTML | 0 | — |
+| [octa_android](https://github.com/dapperdude404/octa_android) | HTML | 1 | — |
 | [octo](https://github.com/dapperdude404/octo) | JavaScript | 0 | v5.0.0 |
-| [octo-ai](https://github.com/dapperdude404/octo-ai) | HTML | 0 | v1.0.0 |
+| [octo-ai](https://github.com/dapperdude404/octo-ai) | HTML | 1 | v1.0.0 |
 | [prompttantu](https://github.com/dapperdude404/prompttantu) | Python | 0 | — |
 | [rex-ai-wearos](https://github.com/dapperdude404/rex-ai-wearos) | Kotlin | 0 | — |
 | [swaadfolio](https://github.com/dapperdude404/swaadfolio) | JavaScript | 0 | — |
