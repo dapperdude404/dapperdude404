@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 174" role="img" aria-labelledby="title desc">
-<title id="title">Daily studio focus for 2026-12-24</title>
-<desc id="desc">Editorial theme DOCUMENT INTELLIGENCE and featured project OCTO AI; no live performance claims.</desc>
+<title id="title">Daily studio focus for 2026-12-25</title>
+<desc id="desc">Editorial theme SECURE BY DESIGN and featured project AI BALANCE BUDDY; no live performance claims.</desc>
 <defs><linearGradient id="bg"><stop stop-color="#071628"/><stop offset="1" stop-color="#201840"/></linearGradient><linearGradient id="line"><stop stop-color="#28D9E9"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
 <rect width="1200" height="174" rx="19" fill="url(#bg)"/>
 <rect x="20" y="19" width="7" height="136" rx="3" fill="url(#line)"/>
 <g font-family="Arial,Helvetica,sans-serif">
-<text x="50" y="46" fill="#6CE9F5" font-size="13" font-weight="700" letter-spacing="2">STUDIO SIGNAL  /  2026-12-24 UTC</text>
-<text x="50" y="94" fill="#F6F8FF" font-size="32" font-weight="800">DOCUMENT INTELLIGENCE</text>
-<text x="51" y="125" fill="#C2D0E3" font-size="17">Create, convert, share and print</text>
+<text x="50" y="46" fill="#6CE9F5" font-size="13" font-weight="700" letter-spacing="2">STUDIO SIGNAL  /  2026-12-25 UTC</text>
+<text x="50" y="94" fill="#F6F8FF" font-size="32" font-weight="800">SECURE BY DESIGN</text>
+<text x="51" y="125" fill="#C2D0E3" font-size="17">Consent, control and least privilege</text>
 <text x="715" y="47" fill="#AC9EFC" font-size="13" font-weight="700" letter-spacing="2">FEATURED PROJECT / ROTATING SPOTLIGHT</text>
-<text x="715" y="93" fill="#FAFAFF" font-size="26" font-weight="800">OCTO AI</text>
-<text x="715" y="122" fill="#BFCBE5" font-size="15">Writing &amp; documents • Offline Android experiments</text>
+<text x="715" y="93" fill="#FAFAFF" font-size="26" font-weight="800">AI BALANCE BUDDY</text>
+<text x="715" y="122" fill="#BFCBE5" font-size="15">Explainable machine-learning research</text>
 <text x="51" y="152" fill="#6D89AD" font-size="11">Editorial rotation • Not latest news, live results, or a shipping claim</text>
 </g>
 <path d="M683 34V139" stroke="#42547A" stroke-width="1"/>
