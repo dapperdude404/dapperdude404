@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="./assets/studio-hero.svg" width="100%" alt="Aryan Sengar — applied AI, engineering and digital products" />
+<img src="./assets/studio-hero.svg" width="100%" alt="Aryan Singh — applied AI, engineering and digital products" />
 
-# Aryan Sengar
-**Independent AI engineering · M.Tech candidate**
+# Aryan Singh
+**ARYAN SINGH STUDIO · Independent AI engineering**
 
 Building useful AI, polished apps and research-backed software for the real world.
 
@@ -11,7 +11,7 @@ Latest public OCTO release is **v5.0.0**. The live demo is the document studio. 
 
 [![OCTO source](https://img.shields.io/badge/OCTO-SOURCE-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dapperdude404/octo)
 [![OCTO demo](https://img.shields.io/badge/OCTO-LIVE_DEMO-0891B2?style=for-the-badge)](https://dapperdude404.github.io/octo/app/)
-[![Portfolio](https://img.shields.io/badge/VIEW-PORTFOLIO-0E7490?style=for-the-badge)](https://ai-journey-engineering-portfolio.leafyhutch64.chatgpt.site)
+[![Portfolio](https://img.shields.io/badge/VIEW-PORTFOLIO-0E7490?style=for-the-badge)](https://dapperdude404.github.io/octo/portfolio/)
 [![Engineering Workbench](https://img.shields.io/badge/OPEN-APP_KITCHEN-101827?style=for-the-badge)](./PROJECT_WORKBENCH.md)
 
 **AI Engineering** · **On-device experiments** · **Android** · **Web** · **Research**
@@ -100,4 +100,4 @@ This is an independent creator/developer studio portfolio, not a claim of a regi
 
 ---
 
-<div align="center"><strong>Aryan Sengar</strong> · Imagine. Engineer. Innovate.<br/>© Independent developer portfolio · No fabricated metrics, testimonials or client logos.</div>
+<div align="center"><strong>Aryan Singh</strong> · Imagine. Engineer. Innovate.<br/>© Independent developer portfolio · No fabricated metrics, testimonials or client logos.</div>
