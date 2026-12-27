@@ -102,8 +102,16 @@ This is an independent creator/developer studio portfolio, not a claim of a regi
 
 <div align="center">
 
-<marquee behavior="scroll" direction="left" scrollamount="8" style="color:#00f0ff; font-weight:700; font-size:1.15em; letter-spacing:1px; text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff, 0 0 30px #00f0ff;">
-IMAGINE · ENGINEER · INNOVATE · BUILD · SHIP · REPEAT · ARYAN SINGH STUDIO · USEFUL AI · SHARP APPS · RESEARCH THAT SHIPS ·
+<marquee behavior="scroll" direction="left" scrollamount="7" style="color:#00f0ff; font-weight:700; font-size:1.1em; letter-spacing:1px; text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff;">
+IMAGINE · ENGINEER · INNOVATE · BUILD · SHIP · REPEAT · ARYAN SINGH STUDIO ·
+</marquee>
+
+<marquee behavior="scroll" direction="right" scrollamount="5" style="color:#ff00ff; font-weight:700; font-size:1.05em; letter-spacing:1px; text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;">
+USEFUL AI · SHARP APPS · RESEARCH THAT SHIPS · ON-DEVICE · PRIVACY-AWARE · EVIDENCE-LED ·
+</marquee>
+
+<marquee behavior="scroll" direction="left" scrollamount="9" style="color:#39ff14; font-weight:700; font-size:1.0em; letter-spacing:1px; text-shadow: 0 0 10px #39ff14, 0 0 20px #39ff14;">
+OCTO V5 · DOCUMENT STUDIO · BALANCE SHARE · SMARTPLANT AI · SWAADFOLIO · INKVERSE ·
 </marquee>
 
 <br/>
