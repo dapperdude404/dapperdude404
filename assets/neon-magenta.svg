@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="48" viewBox="0 0 1400 48">
+  <defs>
+    <filter id="glow-magenta">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1400" height="48" fill="#050510"/>
+  <text x="0" y="32" font-family="ui-monospace, monospace" font-size="17" font-weight="700" fill="#ff00ff" filter="url(#glow-magenta)" letter-spacing="2">
+    <animate attributeName="x" from="1400" to="-1200" dur="18s" repeatCount="indefinite"/>
+    FULL-STACK DEVELOPMENT. NEXT-GENERATION THINKING. · ENGINEER WITH PURPOSE. INNOVATE WITHOUT LIMITS. · ARYAN SINGH STUDIO — INDEPENDENT AI ENGINEERING. ·
+  </text>
+</svg>
