@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="48" viewBox="0 0 1400 48">
+  <defs>
+    <filter id="glow-violet">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1400" height="48" fill="#050510"/>
+  <text x="0" y="32" font-family="ui-monospace, monospace" font-size="18" font-weight="700" fill="#a78bfa" filter="url(#glow-violet)" letter-spacing="3">
+    <animate attributeName="x" from="-1100" to="1400" dur="24s" repeatCount="indefinite"/>
+    AI | TURNING INTELLIGENCE INTO IMPACT. · THINK DEEP. BUILD SMART. SHIP BETTER. · FROM EXPERIMENTS TO REAL-WORLD ENGINEERING. ·
+  </text>
+</svg>
