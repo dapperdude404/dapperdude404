@@ -5,9 +5,9 @@
 # Aryan Singh
 **ARYAN SINGH STUDIO · Independent AI engineering**
 
-Building useful AI, polished apps, and research-backed software that actually ships.
+Useful AI. Sharp apps. Research that actually ships.
 
-Public OCTO release is **v5.0.0**. The live demo is the document studio. Offline model runtime is a development target, not a release.
+OCTO **v5.0.0** is out. Document studio is live. Offline runtime is still on the board.
 
 [![OCTO source](https://img.shields.io/badge/OCTO-SOURCE-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dapperdude404/octo)
 [![OCTO demo](https://img.shields.io/badge/OCTO-LIVE_DEMO-0891B2?style=for-the-badge)](https://dapperdude404.github.io/octo/app/)
@@ -21,16 +21,16 @@ Public OCTO release is **v5.0.0**. The live demo is the document studio. Offline
 ---
 
 ## 01 / Studio Pulse
-*One rotating engineering theme. One project in focus.*
+*One theme. One project. Always moving.*
 
 <div align="center">
 <img src="./assets/daily-focus.svg" width="100%" alt="Daily rotating, editorial engineering focus and featured public project" />
 </div>
 
-<sub>Automatically refreshed by GitHub Actions on a daily UTC schedule. The theme and project spotlight rotate from a curated editorial list; they are not live news, activity rankings, or release claims. Scheduled runs can be delayed by GitHub.</sub>
+<sub>Daily editorial rotation via GitHub Actions. Themes and project highlights, not live news or release claims. Updates may be delayed by caching.</sub>
 
 ## 02 / Mission Control
-*Intelligence, applications, research and engineering.*
+*Intelligence. Products. Research. Tools.*
 
 | Artificial intelligence | Software products | Research & engineering | Developer tooling |
 |---|---|---|---|
@@ -38,7 +38,7 @@ Public OCTO release is **v5.0.0**. The live demo is the document studio. Offline
 | *Human-centered, privacy-aware, evidence-led* | *Fast interfaces, real workflows* | *Measured claims, documented limits* | *Tests before releases* |
 
 ## 03 / Product Lab
-*From experiments to real-world applications.*
+*Work that leaves the lab.*
 
 <div align="center"><img src="./assets/lab-products.svg" width="100%" alt="Seven studio projects. Links are in the table under this picture." /></div>
 
@@ -57,7 +57,7 @@ The picture is a map. The links are in the table.
 <sub>All work is presented according to its real stage. A web preview, prototype, debug APK or passing CI does not by itself establish a finished production product.</sub>
 
 ## 04 / Engineering DNA
-*The stack behind the work.*
+*The stack that ships.*
 
 <div align="center">
 
@@ -102,17 +102,9 @@ This is an independent creator/developer studio portfolio, not a claim of a regi
 
 <div align="center">
 
-<marquee behavior="scroll" direction="left" scrollamount="7" style="color:#00f0ff; font-weight:700; font-size:1.1em; letter-spacing:1px; text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff;">
-IMAGINE · ENGINEER · INNOVATE · BUILD · SHIP · REPEAT · ARYAN SINGH STUDIO ·
-</marquee>
-
-<marquee behavior="scroll" direction="right" scrollamount="5" style="color:#ff00ff; font-weight:700; font-size:1.05em; letter-spacing:1px; text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;">
-USEFUL AI · SHARP APPS · RESEARCH THAT SHIPS · ON-DEVICE · PRIVACY-AWARE · EVIDENCE-LED ·
-</marquee>
-
-<marquee behavior="scroll" direction="left" scrollamount="9" style="color:#39ff14; font-weight:700; font-size:1.0em; letter-spacing:1px; text-shadow: 0 0 10px #39ff14, 0 0 20px #39ff14;">
-OCTO V5 · DOCUMENT STUDIO · BALANCE SHARE · SMARTPLANT AI · SWAADFOLIO · INKVERSE ·
-</marquee>
+<img src="./assets/neon-line-1.svg" width="100%" alt="IMAGINE · ENGINEER · INNOVATE · BUILD · SHIP · REPEAT" />
+<img src="./assets/neon-line-2.svg" width="100%" alt="USEFUL AI · SHARP APPS · RESEARCH THAT SHIPS" />
+<img src="./assets/neon-line-3.svg" width="100%" alt="OCTO V5 · DOCUMENT STUDIO · BALANCE SHARE" />
 
 <br/>
 
