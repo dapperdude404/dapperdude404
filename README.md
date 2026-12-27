@@ -100,4 +100,15 @@ This is an independent creator/developer studio portfolio, not a claim of a regi
 
 ---
 
-<div align="center"><strong>Aryan Singh</strong> · Imagine. Engineer. Innovate.<br/>© Independent developer portfolio · No fabricated metrics, testimonials or client logos.</div>
+<div align="center">
+
+<marquee behavior="scroll" direction="left" scrollamount="6" style="color:#00f0ff; font-weight:600; font-size:1.1em; text-shadow: 0 0 8px #00f0ff, 0 0 16px #00f0ff;">
+IMAGINE · ENGINEER · INNOVATE · BUILD · SHIP · REPEAT · ARYAN SINGH STUDIO · USEFUL AI · POLISHED APPS · RESEARCH THAT SHIPS ·
+</marquee>
+
+<br/>
+
+<strong>Aryan Singh</strong> · Imagine. Engineer. Innovate.<br/>
+© Independent developer portfolio · No fabricated metrics, testimonials or client logos.
+
+</div>
