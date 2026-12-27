@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40">
+  <defs>
+    <filter id="glow2">
+      <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="40" fill="#0a0a0a"/>
+  <text x="0" y="26" font-family="monospace" font-size="16" font-weight="700" fill="#ff00ff" filter="url(#glow2)" letter-spacing="2">
+    <animate attributeName="x" from="-800" to="1200" dur="22s" repeatCount="indefinite"/>
+    USEFUL AI · SHARP APPS · RESEARCH THAT SHIPS · ON-DEVICE · PRIVACY-AWARE ·
+  </text>
+</svg>
