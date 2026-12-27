@@ -5,23 +5,23 @@
 # Aryan Singh
 **ARYAN SINGH STUDIO · Independent AI engineering**
 
-Building useful AI, polished apps, and research-backed software that actually ships.
+Useful AI. Polished apps. Research that ships.
 
-Latest public OCTO release is **v5.0.0**. Live demo is the document studio. Offline model runtime is a development target, not a release.
+OCTO **v5.0.0** is live. Document studio is the public demo. Offline runtime is still a target.
 
 [![OCTO source](https://img.shields.io/badge/OCTO-SOURCE-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dapperdude404/octo)
 [![OCTO demo](https://img.shields.io/badge/OCTO-LIVE_DEMO-0891B2?style=for-the-badge)](https://dapperdude404.github.io/octo/app/)
 [![Portfolio](https://img.shields.io/badge/VIEW-PORTFOLIO-0E7490?style=for-the-badge)](https://dapperdude404.github.io/octo/portfolio/)
 [![Engineering Workbench](https://img.shields.io/badge/OPEN-APP_KITCHEN-101827?style=for-the-badge)](./PROJECT_WORKBENCH.md)
 
-**AI Engineering** · **On-device experiments** · **Android** · **Web** · **Research**
+**AI Engineering** · **On-device** · **Android** · **Web** · **Research**
 
 </div>
 
 ---
 
 ## 01 / Studio Pulse
-*One rotating engineering theme. One project in focus.*
+*One theme. One project. Rotating focus.*
 
 <div align="center">
 <img src="./assets/daily-focus.svg" width="100%" alt="Daily rotating, editorial engineering focus and featured public project" />
@@ -30,15 +30,15 @@ Latest public OCTO release is **v5.0.0**. Live demo is the document studio. Offl
 <sub>Daily editorial rotation via GitHub Actions. Themes and project highlights, not live news or release claims. Updates may be delayed by caching.</sub>
 
 ## 02 / Mission Control
-*Intelligence, applications, research and engineering.*
+*Intelligence, products, research, tools.*
 
 | Artificial intelligence | Software products | Research & engineering | Developer tooling |
 |---|---|---|---|
 | On-device experiments, applied ML, explainability | Android apps, responsive web apps, document workflows | M.Tech AI experiments, model assessment, reproducible methods | Automation, GitHub Actions, CI, debugging and diagnostics |
-| *Human-centered, privacy-aware and evidence-led* | *Fast interfaces with real workflows* | *Measured claims and documented limits* | *Tests before releases* |
+| *Human-centered, privacy-aware, evidence-led* | *Fast interfaces, real workflows* | *Measured claims, documented limits* | *Tests before releases* |
 
 ## 03 / Product Lab
-*From experiments to real-world applications.*
+*Experiments that leave the lab.*
 
 <div align="center"><img src="./assets/lab-products.svg" width="100%" alt="Seven studio projects. Links are in the table under this picture." /></div>
 
@@ -57,13 +57,13 @@ The picture is a map. The links are in the table.
 <sub>All work is presented according to its real stage. A web preview, prototype, debug APK or passing CI does not by itself establish a finished production product.</sub>
 
 ## 04 / Engineering DNA
-*The technology behind the ideas.*
+*The stack behind the work.*
 
 <div align="center">
 
 `01 RESEARCH` → `02 DESIGN` → `03 BUILD` → `04 TEST` → `05 RELEASE`
 
-**Research-led development · Reproducible experiments · Guarded releases**
+**Research-led · Reproducible · Guarded**
 
 </div>
 
@@ -81,7 +81,7 @@ Rust, Go, C/C++, advanced Kotlin, LLM runtime optimization, RAG, ONNX, Linux sys
 </details>
 
 ## 05 / Engineering Radar
-*Public development signals and project activity.*
+*Public signals only.*
 
 The profile automatically refreshes a public-only repository dashboard and a sampled push-activity visualization. These are public signals, **not** complete contribution counts, commercial performance or private-project insights.
 
@@ -90,7 +90,7 @@ The profile automatically refreshes a public-only repository dashboard and a sam
 <div align="center"><img src="./assets/public-activity.svg" width="100%" alt="Sample of recent public GitHub push events" /></div>
 
 ## 06 / Connect & Collaborate
-*Build something meaningful.*
+*Start from the work.*
 
 This is an independent creator/developer studio portfolio, not a claim of a registered corporation, paid agency history, or verified commercial clients. For collaboration, feature requests or technical discussions, start from a public project issue or repository discussion.
 
