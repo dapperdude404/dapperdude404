@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40">
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="40" fill="#0a0a0a"/>
+  <text x="0" y="26" font-family="monospace" font-size="16" font-weight="700" fill="#00f0ff" filter="url(#glow)" letter-spacing="2">
+    <animate attributeName="x" from="1200" to="-800" dur="18s" repeatCount="indefinite"/>
+    IMAGINE · ENGINEER · INNOVATE · BUILD · SHIP · REPEAT · ARYAN SINGH STUDIO ·
+  </text>
+</svg>
