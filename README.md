@@ -3,9 +3,9 @@
 <img src="./assets/studio-hero.svg" width="100%" alt="Aryan Singh — applied AI, engineering and digital products" />
 
 # Aryan Singh
-**ARYAN SINGH STUDIO · Independent AI engineering**
+**ARYAN SINGH STUDIO · Full-Stack AI & Embedded Systems**
 
-Useful AI. Sharp apps. Research that actually ships.
+Useful AI. Sharp apps. Research that ships.
 
 OCTO **v5.0.0** is out. Document studio is live. Offline runtime is still on the board.
 
@@ -16,11 +16,23 @@ OCTO **v5.0.0** is out. Document studio is live. Offline runtime is still on the
 
 **AI Engineering** · **On-device** · **Android** · **Web** · **Research**
 
+<img src="./assets/neon-cyan.svg" width="100%" alt="IMAGINE. ENGINEER. INNOVATE." />
+<img src="./assets/neon-violet.svg" width="100%" alt="AI | TURNING INTELLIGENCE INTO IMPACT." />
+<img src="./assets/neon-magenta.svg" width="100%" alt="FULL-STACK DEVELOPMENT. NEXT-GENERATION THINKING." />
+
 </div>
 
 ---
 
-## 01 / Studio Pulse
+## 01 / Command Center
+*Intelligence. Products. Research. Tools.*
+
+| Artificial intelligence | Software products | Research & engineering | Developer tooling |
+|---|---|---|---|
+| On-device experiments, applied ML, explainability | Android apps, responsive web apps, document workflows | M.Tech AI experiments, model assessment, reproducible methods | Automation, GitHub Actions, CI, debugging and diagnostics |
+| *Human-centered, privacy-aware, evidence-led* | *Fast interfaces, real workflows* | *Measured claims, documented limits* | *Tests before releases* |
+
+## 02 / Studio Pulse
 *One theme. One project. Always moving.*
 
 <div align="center">
@@ -29,20 +41,36 @@ OCTO **v5.0.0** is out. Document studio is live. Offline runtime is still on the
 
 <sub>Daily editorial rotation via GitHub Actions. Themes and project highlights, not live news or release claims. Updates may be delayed by caching.</sub>
 
-## 02 / Mission Control
-*Intelligence. Products. Research. Tools.*
+## 03 / Character Universe
+*Original studio mascots. One engineering universe.*
 
-| Artificial intelligence | Software products | Research & engineering | Developer tooling |
-|---|---|---|---|
-| On-device experiments, applied ML, explainability | Android apps, responsive web apps, document workflows | M.Tech AI experiments, model assessment, reproducible methods | Automation, GitHub Actions, CI, debugging and diagnostics |
-| *Human-centered, privacy-aware, evidence-led* | *Fast interfaces, real workflows* | *Measured claims, documented limits* | *Tests before releases* |
+| Character | Role | Slogan |
+|:--|:--|:--|
+| ![OCTO](./assets/character-octo.svg) **OCTO** | AI engineering and intelligence | Turning intelligence into impact |
+| ![REX](./assets/character-rex.svg) **REX** | Quantitative research and analysis | Measure what matters |
+| ![NEXUS](./assets/character-nexus.svg) **NEXUS** | Full-stack architecture | Connect everything |
+| ![CIRCUIT](./assets/character-circuit.svg) **CIRCUIT** | Embedded systems and hardware | Hardware meets software |
+| ![PIXEL](./assets/character-pixel.svg) **PIXEL** | Creative UI/UX and visual design | Make it clear |
+| ![SENTINEL](./assets/character-sentinel.svg) **SENTINEL** | Cybersecurity and system protection | Guard the perimeter |
+| ![QUANT](./assets/character-quant.svg) **QUANT** | Machine learning and mathematical research | Numbers first |
+| ![NOVA](./assets/character-nova.svg) **NOVA** | Experimental AI and future technology | What comes next |
 
-## 03 / Product Lab
+## 04 / AI Research Lab
+*Active experiments, completed work, and future targets.*
+
+| Area | Status |
+|:--|:--|
+| Machine learning & deep learning | Active experiments |
+| Explainable AI (SHAP, local scores) | Active — scores are not authorship proof |
+| RAG systems | Exploration |
+| Local LLM / offline runtime | Development target, not released |
+| Model evaluation & quantitative research | Active |
+| Edge AI & ONNX | Exploration |
+
+## 05 / Product Lab
 *Work that leaves the lab.*
 
-<div align="center"><img src="./assets/lab-products.svg" width="100%" alt="Seven studio projects. Links are in the table under this picture." /></div>
-
-The picture is a map. The links are in the table.
+<div align="center"><img src="./assets/lab-products.svg" width="100%" alt="Studio projects. Links are in the table." /></div>
 
 | Product | Stage | Evidence |
 |:--|:--|:--|
@@ -56,16 +84,8 @@ The picture is a map. The links are in the table.
 
 <sub>All work is presented according to its real stage. A web preview, prototype, debug APK or passing CI does not by itself establish a finished production product.</sub>
 
-## 04 / Engineering DNA
+## 06 / Software Engineering
 *The stack that ships.*
-
-<div align="center">
-
-`01 RESEARCH` → `02 DESIGN` → `03 BUILD` → `04 TEST` → `05 RELEASE`
-
-**Research-led · Reproducible · Guarded**
-
-</div>
 
 | Layer | Tools and practice |
 |:--|:--|
@@ -74,13 +94,17 @@ The picture is a map. The links are in the table.
 | **Android & delivery** | Kotlin · Jetpack Compose · Capacitor · Flutter · GitHub Actions |
 | **Backends & infrastructure** | PostgreSQL · Prisma · REST APIs · Render · Git & GitHub |
 
-<details><summary><strong>Current learning and exploration</strong></summary>
+## 07 / Embedded Systems
+*Hardware-software integration and edge experiments.*
 
-Rust, Go, C/C++, advanced Kotlin, LLM runtime optimization, RAG, ONNX, Linux systems, security engineering and cloud-native architecture. Exploration does not imply prior production experience.
+Exploration of embedded systems, IoT, and hardware-software interfaces. Not claimed as production expertise. Current focus is Android (Kotlin / Compose) and on-device experiments.
 
-</details>
+## 08 / Developer Toolkit
+*Automation, CI, and diagnostics.*
 
-## 05 / Engineering Radar
+GitHub Actions, CI pipelines, debugging tools, and reproducible builds. Tests before releases.
+
+## 09 / Open-Source Radar
 *Public signals only.*
 
 The profile automatically refreshes a public-only repository dashboard and a sampled push-activity visualization. These are public signals, **not** complete contribution counts, commercial performance or private-project insights.
@@ -89,7 +113,15 @@ The profile automatically refreshes a public-only repository dashboard and a sam
 
 <div align="center"><img src="./assets/public-activity.svg" width="100%" alt="Sample of recent public GitHub push events" /></div>
 
-## 06 / Connect & Collaborate
+## 10 / Engineering Roadmap
+*What is next.*
+
+- Balance Share: complete same-Wi-Fi discovery, multi-file queue, and release packaging
+- OCTO: offline model runtime as a development target
+- Edge AI and ONNX experiments
+- Continued research documentation
+
+## 11 / Connect & Collaborate
 *Start from the work.*
 
 This is an independent creator/developer studio portfolio, not a claim of a registered corporation, paid agency history, or verified commercial clients. For collaboration, feature requests or technical discussions, start from a public project issue or repository discussion.
@@ -102,9 +134,9 @@ This is an independent creator/developer studio portfolio, not a claim of a regi
 
 <div align="center">
 
-<img src="./assets/neon-line-1.svg" width="100%" alt="IMAGINE · ENGINEER · INNOVATE · BUILD · SHIP · REPEAT" />
-<img src="./assets/neon-line-2.svg" width="100%" alt="USEFUL AI · SHARP APPS · RESEARCH THAT SHIPS" />
-<img src="./assets/neon-line-3.svg" width="100%" alt="OCTO V5 · DOCUMENT STUDIO · BALANCE SHARE" />
+<img src="./assets/neon-cyan.svg" width="100%" alt="IMAGINE. ENGINEER. INNOVATE." />
+<img src="./assets/neon-violet.svg" width="100%" alt="AI | TURNING INTELLIGENCE INTO IMPACT." />
+<img src="./assets/neon-magenta.svg" width="100%" alt="ARYAN SINGH STUDIO — INDEPENDENT AI ENGINEERING." />
 
 <br/>
 
