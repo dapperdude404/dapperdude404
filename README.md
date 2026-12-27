@@ -5,9 +5,9 @@
 # Aryan Singh
 **ARYAN SINGH STUDIO · Independent AI engineering**
 
-Useful AI. Polished apps. Research that ships.
+Useful AI. Sharp apps. Research that actually ships.
 
-OCTO **v5.0.0** is live. Document studio is the public demo. Offline runtime is still a target.
+OCTO **v5.0.0** is out. Document studio is live. Offline runtime is still on the board.
 
 [![OCTO source](https://img.shields.io/badge/OCTO-SOURCE-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dapperdude404/octo)
 [![OCTO demo](https://img.shields.io/badge/OCTO-LIVE_DEMO-0891B2?style=for-the-badge)](https://dapperdude404.github.io/octo/app/)
@@ -21,7 +21,7 @@ OCTO **v5.0.0** is live. Document studio is the public demo. Offline runtime is 
 ---
 
 ## 01 / Studio Pulse
-*One theme. One project. Rotating focus.*
+*One theme. One project. Always moving.*
 
 <div align="center">
 <img src="./assets/daily-focus.svg" width="100%" alt="Daily rotating, editorial engineering focus and featured public project" />
@@ -30,7 +30,7 @@ OCTO **v5.0.0** is live. Document studio is the public demo. Offline runtime is 
 <sub>Daily editorial rotation via GitHub Actions. Themes and project highlights, not live news or release claims. Updates may be delayed by caching.</sub>
 
 ## 02 / Mission Control
-*Intelligence, products, research, tools.*
+*Intelligence. Products. Research. Tools.*
 
 | Artificial intelligence | Software products | Research & engineering | Developer tooling |
 |---|---|---|---|
@@ -38,7 +38,7 @@ OCTO **v5.0.0** is live. Document studio is the public demo. Offline runtime is 
 | *Human-centered, privacy-aware, evidence-led* | *Fast interfaces, real workflows* | *Measured claims, documented limits* | *Tests before releases* |
 
 ## 03 / Product Lab
-*Experiments that leave the lab.*
+*Work that leaves the lab.*
 
 <div align="center"><img src="./assets/lab-products.svg" width="100%" alt="Seven studio projects. Links are in the table under this picture." /></div>
 
@@ -57,7 +57,7 @@ The picture is a map. The links are in the table.
 <sub>All work is presented according to its real stage. A web preview, prototype, debug APK or passing CI does not by itself establish a finished production product.</sub>
 
 ## 04 / Engineering DNA
-*The stack behind the work.*
+*The stack that ships.*
 
 <div align="center">
 
@@ -102,8 +102,8 @@ This is an independent creator/developer studio portfolio, not a claim of a regi
 
 <div align="center">
 
-<marquee behavior="scroll" direction="left" scrollamount="6" style="color:#00f0ff; font-weight:600; font-size:1.1em; text-shadow: 0 0 8px #00f0ff, 0 0 16px #00f0ff;">
-IMAGINE · ENGINEER · INNOVATE · BUILD · SHIP · REPEAT · ARYAN SINGH STUDIO · USEFUL AI · POLISHED APPS · RESEARCH THAT SHIPS ·
+<marquee behavior="scroll" direction="left" scrollamount="8" style="color:#00f0ff; font-weight:700; font-size:1.15em; letter-spacing:1px; text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff, 0 0 30px #00f0ff;">
+IMAGINE · ENGINEER · INNOVATE · BUILD · SHIP · REPEAT · ARYAN SINGH STUDIO · USEFUL AI · SHARP APPS · RESEARCH THAT SHIPS ·
 </marquee>
 
 <br/>
