@@ -5,9 +5,9 @@
 # Aryan Singh
 **ARYAN SINGH STUDIO · Independent AI engineering**
 
-Useful AI. Sharp apps. Research that actually ships.
+Building useful AI, polished apps, and research-backed software that actually ships.
 
-OCTO **v5.0.0** is out. Document studio is live. Offline runtime is still on the board.
+Public OCTO release is **v5.0.0**. The live demo is the document studio. Offline model runtime is a development target, not a release.
 
 [![OCTO source](https://img.shields.io/badge/OCTO-SOURCE-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dapperdude404/octo)
 [![OCTO demo](https://img.shields.io/badge/OCTO-LIVE_DEMO-0891B2?style=for-the-badge)](https://dapperdude404.github.io/octo/app/)
@@ -21,16 +21,16 @@ OCTO **v5.0.0** is out. Document studio is live. Offline runtime is still on the
 ---
 
 ## 01 / Studio Pulse
-*One theme. One project. Always moving.*
+*One rotating engineering theme. One project in focus.*
 
 <div align="center">
 <img src="./assets/daily-focus.svg" width="100%" alt="Daily rotating, editorial engineering focus and featured public project" />
 </div>
 
-<sub>Daily editorial rotation via GitHub Actions. Themes and project highlights, not live news or release claims. Updates may be delayed by caching.</sub>
+<sub>Automatically refreshed by GitHub Actions on a daily UTC schedule. The theme and project spotlight rotate from a curated editorial list; they are not live news, activity rankings, or release claims. Scheduled runs can be delayed by GitHub.</sub>
 
 ## 02 / Mission Control
-*Intelligence. Products. Research. Tools.*
+*Intelligence, applications, research and engineering.*
 
 | Artificial intelligence | Software products | Research & engineering | Developer tooling |
 |---|---|---|---|
@@ -38,7 +38,7 @@ OCTO **v5.0.0** is out. Document studio is live. Offline runtime is still on the
 | *Human-centered, privacy-aware, evidence-led* | *Fast interfaces, real workflows* | *Measured claims, documented limits* | *Tests before releases* |
 
 ## 03 / Product Lab
-*Work that leaves the lab.*
+*From experiments to real-world applications.*
 
 <div align="center"><img src="./assets/lab-products.svg" width="100%" alt="Seven studio projects. Links are in the table under this picture." /></div>
 
@@ -57,7 +57,7 @@ The picture is a map. The links are in the table.
 <sub>All work is presented according to its real stage. A web preview, prototype, debug APK or passing CI does not by itself establish a finished production product.</sub>
 
 ## 04 / Engineering DNA
-*The stack that ships.*
+*The stack behind the work.*
 
 <div align="center">
 
