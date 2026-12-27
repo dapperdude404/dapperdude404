@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="48" viewBox="0 0 1400 48">
+  <defs>
+    <filter id="glow-cyan">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1400" height="48" fill="#050510"/>
+  <text x="0" y="32" font-family="ui-monospace, monospace" font-size="18" font-weight="700" fill="#00f0ff" filter="url(#glow-cyan)" letter-spacing="3">
+    <animate attributeName="x" from="1400" to="-1100" dur="20s" repeatCount="indefinite"/>
+    IMAGINE. ENGINEER. INNOVATE. · RESEARCH. BUILD. BREAK LIMITS. · CODE THE FUTURE. BUILD THE IMPOSSIBLE. ·
+  </text>
+</svg>
