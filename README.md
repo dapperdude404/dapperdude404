@@ -5,9 +5,9 @@
 # Aryan Singh
 **ARYAN SINGH STUDIO · Independent AI engineering**
 
-Building useful AI, polished apps and research-backed software for the real world.
+Building useful AI, polished apps, and research-backed software that actually ships.
 
-Latest public OCTO release is **v5.0.0**. The live demo is the document studio. An offline model runtime is a development target, not a release.
+Latest public OCTO release is **v5.0.0**. Live demo is the document studio. Offline model runtime is a development target, not a release.
 
 [![OCTO source](https://img.shields.io/badge/OCTO-SOURCE-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dapperdude404/octo)
 [![OCTO demo](https://img.shields.io/badge/OCTO-LIVE_DEMO-0891B2?style=for-the-badge)](https://dapperdude404.github.io/octo/app/)
@@ -52,7 +52,7 @@ The picture is a map. The links are in the table.
 | **[Swaadfolio](https://github.com/dapperdude404/swaadfolio)** | Local-first Indian recipe collection. | [Source](https://github.com/dapperdude404/swaadfolio) |
 | **[AI Laptop Manager](https://github.com/dapperdude404/ai-laptop-manager)** | Windows visibility and guarded cleanup. Not an autonomous agent. | [Source](https://github.com/dapperdude404/ai-laptop-manager) |
 | **INKVERSE** | Digital publishing concept. Web preview only. Source is private. | [Preview](https://inkverse-evolution.onrender.com) |
-| **[Balance Share](https://github.com/dapperdude404/balance-share)** | Device-to-device transfer, still in development. | [Source](https://github.com/dapperdude404/balance-share) |
+| **[Balance Share](https://github.com/dapperdude404/balance-share)** | Private device-to-device transfer. Same-Wi-Fi discovery, SAF destinations, advanced MVI. Still in development. | [Source](https://github.com/dapperdude404/balance-share) |
 
 <sub>All work is presented according to its real stage. A web preview, prototype, debug APK or passing CI does not by itself establish a finished production product.</sub>
 
@@ -71,7 +71,7 @@ The picture is a map. The links are in the table.
 |:--|:--|
 | **AI & data** | Python · PyTorch · TensorFlow · scikit-learn · XGBoost · SHAP |
 | **Applications** | JavaScript · HTML/CSS · Streamlit · Node.js · Express · FastAPI |
-| **Android & delivery** | Kotlin experimentation · Capacitor · Flutter · GitHub Actions |
+| **Android & delivery** | Kotlin · Jetpack Compose · Capacitor · Flutter · GitHub Actions |
 | **Backends & infrastructure** | PostgreSQL · Prisma · REST APIs · Render · Git & GitHub |
 
 <details><summary><strong>Current learning and exploration</strong></summary>
