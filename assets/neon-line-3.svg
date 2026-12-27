@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40">
+  <defs>
+    <filter id="glow3">
+      <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="40" fill="#0a0a0a"/>
+  <text x="0" y="26" font-family="monospace" font-size="15" font-weight="700" fill="#39ff14" filter="url(#glow3)" letter-spacing="2">
+    <animate attributeName="x" from="1200" to="-900" dur="16s" repeatCount="indefinite"/>
+    OCTO V5 · DOCUMENT STUDIO · BALANCE SHARE · SMARTPLANT AI · SWAADFOLIO ·
+  </text>
+</svg>
