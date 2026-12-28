@@ -7,14 +7,15 @@
 # Aryan Singh
 **ARYAN SINGH STUDIO · Full-Stack AI & Embedded Systems**
 
-Useful AI. Sharp apps. Research that ships.
+Building useful AI, polished apps, and research-backed software that actually ships.
 
-OCTO **v5.0.0** is out. Document studio is live. Offline runtime is still on the board.
+Public OCTO release: **v5.0.0**. The live demo is the document studio. Offline model runtime remains a development target, not a released feature.
 
 [![OCTO source](https://img.shields.io/badge/OCTO-SOURCE-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dapperdude404/octo)
 [![OCTO demo](https://img.shields.io/badge/OCTO-LIVE_DEMO-0891B2?style=for-the-badge)](https://dapperdude404.github.io/octo/app/)
 [![Portfolio](https://img.shields.io/badge/VIEW-PORTFOLIO-0E7490?style=for-the-badge)](https://dapperdude404.github.io/octo/portfolio/)
 [![Engineering Workbench](https://img.shields.io/badge/OPEN-APP_KITCHEN-101827?style=for-the-badge)](./PROJECT_WORKBENCH.md)
+[![Studio OS](https://img.shields.io/badge/LAUNCH-STUDIO_OS-7C3AED?style=for-the-badge&logo=github)](./studio-os/)
 
 **AI Engineering** · **On-device** · **Android** · **Web** · **Research**
 
