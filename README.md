@@ -34,7 +34,16 @@ OCTO **v5.0.0** is out. Document studio is live. Offline runtime is still on the
 | On-device experiments, applied ML, explainability | Android apps, responsive web apps, document workflows | M.Tech AI experiments, model assessment, reproducible methods | Automation, GitHub Actions, CI, debugging and diagnostics |
 | *Human-centered, privacy-aware, evidence-led* | *Fast interfaces, real workflows* | *Measured claims, documented limits* | *Tests before releases* |
 
-## 02 / Studio Pulse
+## 02 / Living Systems Map
+*Not just a portfolio — a map of how the studio thinks, builds and ships.*
+
+<div align="center">
+<img src="./assets/studio-neural-mesh.svg" width="100%" alt="Animated Studio Neural Mesh connecting AI research, product engineering, embedded systems, data and release quality gates" />
+</div>
+
+<sub>Conceptual architecture map of the studio's engineering domains. Animated signal paths are visual effects, not telemetry or live system connections.</sub>
+
+## 03 / Studio Pulse
 *One theme. One project. Always moving.*
 
 <div align="center">
@@ -43,7 +52,7 @@ OCTO **v5.0.0** is out. Document studio is live. Offline runtime is still on the
 
 <sub>Daily editorial rotation via GitHub Actions. Themes and project highlights, not live news or release claims. Updates may be delayed by caching.</sub>
 
-## 03 / Character Universe
+## 04 / Character Universe
 *Original studio mascots. One engineering universe.*
 
 | Character | Role | Slogan |
@@ -57,7 +66,7 @@ OCTO **v5.0.0** is out. Document studio is live. Offline runtime is still on the
 | ![QUANT](./assets/character-quant.svg) **QUANT** | Machine learning and mathematical research | Numbers first |
 | ![NOVA](./assets/character-nova.svg) **NOVA** | Experimental AI and future technology | What comes next |
 
-## 04 / AI Research Lab
+## 05 / AI Research Lab
 *Active experiments, completed work, and future targets.*
 
 <div align="center">
@@ -73,7 +82,7 @@ OCTO **v5.0.0** is out. Document studio is live. Offline runtime is still on the
 | Model evaluation & quantitative research | Active |
 | Edge AI & ONNX | Exploration |
 
-## 05 / Product Lab
+## 06 / Product Lab
 *Work that leaves the lab.*
 
 <div align="center"><img src="./assets/lab-products.svg" width="100%" alt="Studio projects. Links are in the table." /></div>
