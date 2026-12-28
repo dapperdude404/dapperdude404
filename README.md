@@ -58,6 +58,10 @@ OCTO **v5.0.0** is out. Document studio is live. Offline runtime is still on the
 ## 04 / AI Research Lab
 *Active experiments, completed work, and future targets.*
 
+<div align="center">
+<img src="./assets/data-mining.svg" width="100%" alt="Two engineers mining data — DATA MINING DUO" />
+</div>
+
 | Area | Status |
 |:--|:--|
 | Machine learning & deep learning | Active experiments |
