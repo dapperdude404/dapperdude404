@@ -100,15 +100,33 @@ Public OCTO release: **v5.0.0**. The live demo is the document studio. Offline m
 
 <sub>All work is presented according to its real stage. A web preview, prototype, debug APK or passing CI does not by itself establish a finished production product.</sub>
 
-## 06 / Software Engineering
-*The stack that ships.*
+## 06 / Languages & Software Engineering
+*Languages used across the studio's public projects and experiments.*
 
-| Layer | Tools and practice |
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
+
+</div>
+
+| Engineering layer | Languages, frameworks & tools |
 |:--|:--|
 | **AI & data** | Python · PyTorch · TensorFlow · scikit-learn · XGBoost · SHAP |
-| **Applications** | JavaScript · HTML/CSS · Streamlit · Node.js · Express · FastAPI |
-| **Android & delivery** | Kotlin · Jetpack Compose · Capacitor · Flutter · GitHub Actions |
-| **Backends & infrastructure** | PostgreSQL · Prisma · REST APIs · Render · Git & GitHub |
+| **Web applications** | JavaScript · TypeScript · HTML5 · CSS3 · Node.js · Express · Streamlit |
+| **Android & cross-platform** | Kotlin · Java · Jetpack Compose · Capacitor · Flutter |
+| **Backend & data** | Python · FastAPI · PostgreSQL · SQL · Prisma · REST APIs |
+| **Automation & delivery** | Bash · YAML · GitHub Actions · Git · CI workflows |
+
+<sub>These badges describe technologies represented across the studio's projects; they are not a measured proficiency ranking. GitHub's own language breakdown is calculated from committed source code in each repository and updates independently of this README.</sub>
 
 ## 07 / Embedded Systems
 *Hardware-software integration and edge experiments.*
