@@ -2,6 +2,8 @@
 
 <img src="./assets/studio-hero.svg" width="100%" alt="Aryan Singh — applied AI, engineering and digital products" />
 
+<img src="./assets/animated-pixel-miners.svg" width="100%" alt="Animated pixel-art engineers walking and swinging neon pickaxes in the Aryan Singh Studio AI lab" />
+
 # Aryan Singh
 **ARYAN SINGH STUDIO · Full-Stack AI & Embedded Systems**
 
