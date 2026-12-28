@@ -11,7 +11,6 @@
   </defs>
   <rect width="800" height="320" fill="url(#bg)"/>
   
-  <!-- Grid -->
   <g stroke="#1a1a3a" stroke-width="0.5">
     <line x1="0" y1="40" x2="800" y2="40"/>
     <line x1="0" y1="80" x2="800" y2="80"/>
@@ -22,55 +21,98 @@
     <line x1="0" y1="280" x2="800" y2="280"/>
   </g>
   
-  <!-- Left miner -->
-  <g transform="translate(180,60)">
-    <circle cx="40" cy="30" r="18" fill="none" stroke="#00f0ff" stroke-width="2.5" filter="url(#glow)"/>
-    <circle cx="34" cy="26" r="3" fill="#00f0ff"/>
-    <circle cx="46" cy="26" r="3" fill="#00f0ff"/>
-    <path d="M30 38 Q40 46 50 38" fill="none" stroke="#00f0ff" stroke-width="1.5"/>
-    <rect x="25" y="55" width="30" height="45" rx="4" fill="none" stroke="#00f0ff" stroke-width="2"/>
-    <line x1="40" y1="100" x2="40" y2="140" stroke="#00f0ff" stroke-width="2"/>
-    <line x1="40" y1="140" x2="20" y2="165" stroke="#00f0ff" stroke-width="2"/>
-    <line x1="40" y1="140" x2="60" y2="165" stroke="#00f0ff" stroke-width="2"/>
-    <line x1="25" y1="70" x2="5" y2="55" stroke="#00f0ff" stroke-width="2"/>
-    <line x1="55" y1="70" x2="75" y2="50" stroke="#00f0ff" stroke-width="2"/>
-    <!-- Pickaxe -->
-    <line x1="75" y1="50" x2="95" y2="30" stroke="#00f0ff" stroke-width="2.5"/>
-    <polygon points="95,30 105,25 100,35" fill="#00f0ff"/>
+  <!-- Left miner - slow walk + pickaxe swing -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="160,60; 200,60; 160,60" dur="4s" repeatCount="indefinite"/>
+    <g>
+      <circle cx="40" cy="30" r="18" fill="none" stroke="#00f0ff" stroke-width="2.5" filter="url(#glow)"/>
+      <circle cx="34" cy="26" r="3" fill="#00f0ff"/>
+      <circle cx="46" cy="26" r="3" fill="#00f0ff"/>
+      <path d="M30 38 Q40 46 50 38" fill="none" stroke="#00f0ff" stroke-width="1.5"/>
+      <rect x="25" y="55" width="30" height="45" rx="4" fill="none" stroke="#00f0ff" stroke-width="2"/>
+      <line x1="40" y1="100" x2="40" y2="140" stroke="#00f0ff" stroke-width="2">
+        <animate attributeName="x2" values="28;52;28" dur="1.4s" repeatCount="indefinite"/>
+      </line>
+      <line x1="40" y1="100" x2="40" y2="140" stroke="#00f0ff" stroke-width="2">
+        <animate attributeName="x2" values="52;28;52" dur="1.4s" repeatCount="indefinite"/>
+      </line>
+      <line x1="25" y1="70" x2="5" y2="55" stroke="#00f0ff" stroke-width="2">
+        <animate attributeName="y2" values="50;62;50" dur="1.4s" repeatCount="indefinite"/>
+      </line>
+      <line x1="55" y1="70" x2="75" y2="50" stroke="#00f0ff" stroke-width="2">
+        <animate attributeName="y2" values="42;58;42" dur="0.9s" repeatCount="indefinite"/>
+      </line>
+      <line x1="75" y1="50" x2="95" y2="30" stroke="#00f0ff" stroke-width="2.5">
+        <animate attributeName="x2" values="95;112;95" dur="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="30;18;30" dur="0.9s" repeatCount="indefinite"/>
+      </line>
+      <polygon points="95,30 105,25 100,35" fill="#00f0ff">
+        <animate attributeName="points" values="95,30 105,25 100,35; 112,18 122,13 117,23; 95,30 105,25 100,35" dur="0.9s" repeatCount="indefinite"/>
+      </polygon>
+    </g>
   </g>
   
-  <!-- Right miner -->
-  <g transform="translate(420,60)">
-    <circle cx="40" cy="30" r="18" fill="none" stroke="#a78bfa" stroke-width="2.5" filter="url(#glow)"/>
-    <circle cx="34" cy="26" r="3" fill="#a78bfa"/>
-    <circle cx="46" cy="26" r="3" fill="#a78bfa"/>
-    <path d="M30 38 Q40 46 50 38" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
-    <rect x="25" y="55" width="30" height="45" rx="4" fill="none" stroke="#a78bfa" stroke-width="2"/>
-    <line x1="40" y1="100" x2="40" y2="140" stroke="#a78bfa" stroke-width="2"/>
-    <line x1="40" y1="140" x2="20" y2="165" stroke="#a78bfa" stroke-width="2"/>
-    <line x1="40" y1="140" x2="60" y2="165" stroke="#a78bfa" stroke-width="2"/>
-    <line x1="25" y1="70" x2="5" y2="55" stroke="#a78bfa" stroke-width="2"/>
-    <line x1="55" y1="70" x2="75" y2="50" stroke="#a78bfa" stroke-width="2"/>
-    <!-- Pickaxe -->
-    <line x1="5" y1="55" x2="-15" y2="35" stroke="#a78bfa" stroke-width="2.5"/>
-    <polygon points="-15,35 -25,30 -20,40" fill="#a78bfa"/>
+  <!-- Right miner - opposite phase -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="440,60; 400,60; 440,60" dur="4s" repeatCount="indefinite"/>
+    <g>
+      <circle cx="40" cy="30" r="18" fill="none" stroke="#a78bfa" stroke-width="2.5" filter="url(#glow)"/>
+      <circle cx="34" cy="26" r="3" fill="#a78bfa"/>
+      <circle cx="46" cy="26" r="3" fill="#a78bfa"/>
+      <path d="M30 38 Q40 46 50 38" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
+      <rect x="25" y="55" width="30" height="45" rx="4" fill="none" stroke="#a78bfa" stroke-width="2"/>
+      <line x1="40" y1="100" x2="40" y2="140" stroke="#a78bfa" stroke-width="2">
+        <animate attributeName="x2" values="52;28;52" dur="1.4s" repeatCount="indefinite"/>
+      </line>
+      <line x1="40" y1="100" x2="40" y2="140" stroke="#a78bfa" stroke-width="2">
+        <animate attributeName="x2" values="28;52;28" dur="1.4s" repeatCount="indefinite"/>
+      </line>
+      <line x1="25" y1="70" x2="5" y2="55" stroke="#a78bfa" stroke-width="2">
+        <animate attributeName="y2" values="62;50;62" dur="1.4s" repeatCount="indefinite"/>
+      </line>
+      <line x1="55" y1="70" x2="75" y2="50" stroke="#a78bfa" stroke-width="2">
+        <animate attributeName="y2" values="58;42;58" dur="0.9s" repeatCount="indefinite"/>
+      </line>
+      <line x1="5" y1="55" x2="-15" y2="35" stroke="#a78bfa" stroke-width="2.5">
+        <animate attributeName="x2" values="-15;-32;-15" dur="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="y2" values="35;22;35" dur="0.9s" repeatCount="indefinite"/>
+      </line>
+      <polygon points="-15,35 -25,30 -20,40" fill="#a78bfa">
+        <animate attributeName="points" values="-15,35 -25,30 -20,40; -32,22 -42,17 -37,27; -15,35 -25,30 -20,40" dur="0.9s" repeatCount="indefinite"/>
+      </polygon>
+    </g>
   </g>
   
-  <!-- Data blocks being mined -->
+  <!-- Data blocks pulse -->
   <g transform="translate(300,200)">
-    <rect x="0" y="0" width="40" height="40" rx="4" fill="none" stroke="#ff00ff" stroke-width="2" filter="url(#glow)"/>
+    <rect x="0" y="0" width="40" height="40" rx="4" fill="none" stroke="#ff00ff" stroke-width="2" filter="url(#glow)">
+      <animate attributeName="stroke-opacity" values="1;0.35;1" dur="2.1s" repeatCount="indefinite"/>
+    </rect>
     <text x="20" y="26" text-anchor="middle" font-family="monospace" font-size="10" fill="#ff00ff">DATA</text>
-    <rect x="50" y="-10" width="40" height="40" rx="4" fill="none" stroke="#00f0ff" stroke-width="2"/>
+    <rect x="50" y="-10" width="40" height="40" rx="4" fill="none" stroke="#00f0ff" stroke-width="2">
+      <animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite"/>
+    </rect>
     <text x="70" y="16" text-anchor="middle" font-family="monospace" font-size="10" fill="#00f0ff">ML</text>
-    <rect x="100" y="5" width="40" height="40" rx="4" fill="none" stroke="#a78bfa" stroke-width="2"/>
+    <rect x="100" y="5" width="40" height="40" rx="4" fill="none" stroke="#a78bfa" stroke-width="2">
+      <animate attributeName="stroke-opacity" values="1;0.3;1" dur="1.9s" repeatCount="indefinite"/>
+    </rect>
     <text x="120" y="31" text-anchor="middle" font-family="monospace" font-size="10" fill="#a78bfa">AI</text>
   </g>
   
-  <!-- Particles -->
-  <circle cx="280" cy="180" r="2" fill="#00f0ff" opacity="0.8"/>
-  <circle cx="320" cy="160" r="1.5" fill="#ff00ff" opacity="0.6"/>
-  <circle cx="480" cy="170" r="2" fill="#a78bfa" opacity="0.7"/>
-  <circle cx="520" cy="150" r="1.5" fill="#00f0ff" opacity="0.5"/>
+  <!-- Floating particles -->
+  <circle cx="280" cy="180" r="2" fill="#00f0ff">
+    <animate attributeName="cy" values="180;158;180" dur="2.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.8;0.15;0.8" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="320" cy="160" r="1.5" fill="#ff00ff">
+    <animate attributeName="cy" values="160;138;160" dur="3.1s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="480" cy="170" r="2" fill="#a78bfa">
+    <animate attributeName="cy" values="170;148;170" dur="2.3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="520" cy="150" r="1.5" fill="#00f0ff">
+    <animate attributeName="cy" values="150;128;150" dur="2.9s" repeatCount="indefinite"/>
+  </circle>
   
   <text x="400" y="300" text-anchor="middle" font-family="monospace" font-size="14" fill="#00f0ff" filter="url(#glow)" letter-spacing="2">DATA MINING DUO</text>
 </svg>
